@@ -1,0 +1,5347 @@
+{
+  "DRUGS": [
+    {
+      "id": 1,
+      "drugName": "dupilumab",
+      "genericName": "dupilumab",
+      "brandName": "Dupixent",
+      "company": "Sanofi",
+      "devCompany": "Sanofi / Regeneron",
+      "country": "United States",
+      "indication": "Atopic Dermatitis",
+      "stage": "Approved Commercialized",
+      "moleculeNature": "Monoclonal Antibody",
+      "target": "IL-4Rα (CD124)",
+      "mechanism": "IL-4Rα Antagonist",
+      "drugType": "Branded",
+      "innovation": "NME",
+      "firstInClass": true,
+      "technology": "VelocImmune",
+      "originator": "Regeneron Pharmaceuticals Inc",
+      "atc": "D11AH",
+      "description": "Dupilumab (REGN-668, SAR231893, Dupixent) is a monoclonal antibody developed based on VelocImmune technology. Indicated for moderate-to-severe atopic dermatitis, severe asthma with type 2 inflammation, and chronic rhinosinusitis with nasal polyposis.",
+      "patentExpiry": "28-Mar-2031",
+      "therapyArea": "Dermatology",
+      "sales": {
+        "2021": 6207,
+        "2022": 8292,
+        "2023": 10684,
+        "2024": 13014,
+        "2025": 16000
+      },
+      "designations": [
+        "Priority Review",
+        "Breakthrough Therapy",
+        "Orphan Drug"
+      ],
+      "partner": "Sanofi + Regeneron (Nov 2007)"
+    },
+    {
+      "id": 2,
+      "drugName": "eculizumab-aeeb",
+      "genericName": "eculizumab",
+      "brandName": "BKEMV",
+      "company": "Amgen Inc",
+      "devCompany": "Amgen Inc",
+      "country": "United States",
+      "indication": "Myasthenia Gravis",
+      "stage": "Approved Commercialized",
+      "moleculeNature": "Monoclonal Antibody",
+      "target": "Complement C5",
+      "mechanism": "Complement C5 Inhibitor",
+      "drugType": "Branded",
+      "innovation": "Biosimilar",
+      "firstInClass": false,
+      "technology": "Recombinant",
+      "originator": "Alexion Pharmaceuticals",
+      "atc": "L04AA25",
+      "description": "Eculizumab-aeeb (BKEMV) is a biosimilar to Soliris, a terminal complement inhibitor approved for paroxysmal nocturnal hemoglobinuria, atypical hemolytic uremic syndrome, and generalized myasthenia gravis.",
+      "patentExpiry": "2025",
+      "therapyArea": "Neurology",
+      "sales": {
+        "2022": 180,
+        "2023": 310,
+        "2024": 490,
+        "2025": 620
+      },
+      "designations": [
+        "Priority Review",
+        "Orphan Drug"
+      ],
+      "partner": "Amgen (Originator)"
+    },
+    {
+      "id": 3,
+      "drugName": "semaglutide",
+      "genericName": "semaglutide",
+      "brandName": "Ozempic / Wegovy",
+      "company": "Novo Nordisk",
+      "devCompany": "Novo Nordisk",
+      "country": "United States",
+      "indication": "Type 2 Diabetes; Obesity",
+      "stage": "Approved Commercialized",
+      "moleculeNature": "Peptide",
+      "target": "GLP-1 Receptor",
+      "mechanism": "GLP-1 Receptor Agonist",
+      "drugType": "Branded",
+      "innovation": "NME",
+      "firstInClass": false,
+      "technology": "Recombinant",
+      "originator": "Novo Nordisk",
+      "atc": "A10BJ06",
+      "description": "Semaglutide is a GLP-1 receptor agonist approved for type 2 diabetes management (Ozempic) and chronic weight management (Wegovy). It mimics the incretin hormone GLP-1 to lower blood glucose and reduce appetite.",
+      "patentExpiry": "2032",
+      "therapyArea": "Endocrinology",
+      "sales": {
+        "2021": 2100,
+        "2022": 5600,
+        "2023": 14300,
+        "2024": 21200,
+        "2025": 28000
+      },
+      "designations": [
+        "Priority Review",
+        "Breakthrough Therapy"
+      ],
+      "partner": "Novo Nordisk (Originator)"
+    },
+    {
+      "id": 4,
+      "drugName": "pembrolizumab",
+      "genericName": "pembrolizumab",
+      "brandName": "Keytruda",
+      "company": "Merck & Co",
+      "devCompany": "Merck & Co",
+      "country": "United States",
+      "indication": "Non-small Cell Lung Cancer; Melanoma",
+      "stage": "Approved Commercialized",
+      "moleculeNature": "Monoclonal Antibody",
+      "target": "PD-1",
+      "mechanism": "PD-1 Inhibitor",
+      "drugType": "Branded",
+      "innovation": "NME",
+      "firstInClass": false,
+      "technology": "Recombinant",
+      "originator": "Merck & Co",
+      "atc": "L01FF02",
+      "description": "Pembrolizumab is a humanized anti-PD-1 monoclonal antibody used in immuno-oncology. Approved for more than 40 indications across 16+ tumor types including melanoma, NSCLC, and cervical cancer.",
+      "patentExpiry": "2028",
+      "therapyArea": "Oncology",
+      "sales": {
+        "2021": 17200,
+        "2022": 20900,
+        "2023": 25000,
+        "2024": 27100,
+        "2025": 29000
+      },
+      "designations": [
+        "Priority Review",
+        "Breakthrough Therapy",
+        "Accelerated Approval"
+      ],
+      "partner": "Merck (Originator)"
+    },
+    {
+      "id": 5,
+      "drugName": "lecanemab",
+      "genericName": "lecanemab",
+      "brandName": "Leqembi",
+      "company": "Eisai / Biogen",
+      "devCompany": "Eisai / Biogen",
+      "country": "United States",
+      "indication": "Alzheimer Disease",
+      "stage": "Approved Commercialized",
+      "moleculeNature": "Monoclonal Antibody",
+      "target": "Amyloid Beta",
+      "mechanism": "Amyloid Beta Plaque Remover",
+      "drugType": "Branded",
+      "innovation": "NME",
+      "firstInClass": true,
+      "technology": "Recombinant",
+      "originator": "Eisai",
+      "atc": "N06DX",
+      "description": "Lecanemab is a humanized IgG1 monoclonal antibody that targets aggregated soluble and insoluble amyloid beta, approved for early Alzheimer's disease with confirmed amyloid pathology.",
+      "patentExpiry": "2035",
+      "therapyArea": "Neurology",
+      "sales": {
+        "2023": 50,
+        "2024": 470,
+        "2025": 900
+      },
+      "designations": [
+        "Priority Review",
+        "Breakthrough Therapy",
+        "Accelerated Approval"
+      ],
+      "partner": "Eisai + Biogen collaboration"
+    },
+    {
+      "id": 6,
+      "drugName": "tezepelumab",
+      "genericName": "tezepelumab",
+      "brandName": "Tezspire",
+      "company": "AstraZeneca / Amgen",
+      "devCompany": "AstraZeneca",
+      "country": "United States",
+      "indication": "Asthma",
+      "stage": "Approved Commercialized",
+      "moleculeNature": "Monoclonal Antibody",
+      "target": "TSLP",
+      "mechanism": "TSLP Inhibitor",
+      "drugType": "Branded",
+      "innovation": "NME",
+      "firstInClass": true,
+      "technology": "Recombinant",
+      "originator": "AstraZeneca",
+      "atc": "R03DX",
+      "description": "Tezepelumab is an anti-TSLP monoclonal antibody, the first approved biologic for severe asthma without phenotypic restrictions, targeting thymic stromal lymphopoietin upstream of the type 2 inflammatory cascade.",
+      "patentExpiry": "2033",
+      "therapyArea": "Respiratory",
+      "sales": {
+        "2022": 120,
+        "2023": 420,
+        "2024": 790,
+        "2025": 1100
+      },
+      "designations": [
+        "Priority Review",
+        "Breakthrough Therapy"
+      ],
+      "partner": "AstraZeneca + Amgen"
+    },
+    {
+      "id": 7,
+      "drugName": "nirsevimab",
+      "genericName": "nirsevimab",
+      "brandName": "Beyfortus",
+      "company": "AstraZeneca / Sanofi",
+      "devCompany": "AstraZeneca / Sanofi",
+      "country": "United States",
+      "indication": "RSV Prevention in Infants",
+      "stage": "Approved Commercialized",
+      "moleculeNature": "Monoclonal Antibody",
+      "target": "RSV F Protein",
+      "mechanism": "RSV F Protein Neutralizer",
+      "drugType": "Branded",
+      "innovation": "NME",
+      "firstInClass": true,
+      "technology": "Extended half-life mAb",
+      "originator": "AstraZeneca",
+      "atc": "J06BB",
+      "description": "Nirsevimab is a long-acting anti-RSV monoclonal antibody with extended half-life technology, approved for the prevention of RSV-related lower respiratory tract disease in neonates and infants.",
+      "patentExpiry": "2036",
+      "therapyArea": "Infectious Disease",
+      "sales": {
+        "2023": 980,
+        "2024": 1800,
+        "2025": 2300
+      },
+      "designations": [
+        "Priority Review",
+        "Breakthrough Therapy"
+      ],
+      "partner": "AstraZeneca + Sanofi partnership"
+    },
+    {
+      "id": 8,
+      "drugName": "imetelstat",
+      "genericName": "imetelstat",
+      "brandName": "Rytelo",
+      "company": "Johnson & Johnson",
+      "devCompany": "Geron Corporation",
+      "country": "United States",
+      "indication": "Myelodysplastic Syndromes",
+      "stage": "Approved Commercialized",
+      "moleculeNature": "Oligonucleotide",
+      "target": "Telomerase",
+      "mechanism": "Telomerase Inhibitor",
+      "drugType": "Branded",
+      "innovation": "NME",
+      "firstInClass": true,
+      "technology": "Oligonucleotide",
+      "originator": "Geron Corporation",
+      "atc": "L01XX",
+      "description": "Imetelstat is a first-in-class telomerase inhibitor approved for adult patients with low-to-intermediate risk myelodysplastic syndromes who have relapsed after or are refractory to erythropoiesis-stimulating agents.",
+      "patentExpiry": "2034",
+      "therapyArea": "Oncology / Hematology",
+      "sales": {
+        "2024": 85,
+        "2025": 220
+      },
+      "designations": [
+        "Priority Review",
+        "Orphan Drug"
+      ],
+      "partner": "Geron + J&J (2023 collaboration)"
+    }
+  ],
+  "DEVELOPMENT_ROWS": [
+    {
+      "drugName": "eculizumab-aeeb",
+      "company": "Amgen Inc",
+      "devCompany": "Amgen Inc",
+      "country": "United States",
+      "brandName": "BKEMV",
+      "indication": "Myasthenia Gravis",
+      "stage": "Approved Commercialized",
+      "specificPopulation": "",
+      "ageGroups": "Adults",
+      "therapyLine": "",
+      "approvalPath": "",
+      "approvalDate": "10/23/2024",
+      "dosageForm": "",
+      "routeOfAdmin": "Intravenous"
+    },
+    {
+      "drugName": "eculizumab-aeeb",
+      "company": "Amgen Inc",
+      "devCompany": "Amgen Inc",
+      "country": "United States",
+      "brandName": "BKEMV",
+      "indication": "Atypical Hemolytic Uremic Syndrome",
+      "stage": "Approved Commercialized",
+      "specificPopulation": "",
+      "ageGroups": "Adults",
+      "therapyLine": "",
+      "approvalPath": "",
+      "approvalDate": "05/28/2024",
+      "dosageForm": "",
+      "routeOfAdmin": "Intravenous"
+    },
+    {
+      "drugName": "[birch pollen; hazel pollen; olive pollen]",
+      "company": "Droeqe International",
+      "devCompany": "HAL Allergy BV",
+      "country": "Germany",
+      "brandName": "Sublivac",
+      "indication": "Allergic Rhinitis, Seasonal",
+      "stage": "Approved Commercialized",
+      "specificPopulation": "Adults",
+      "ageGroups": "",
+      "therapyLine": "",
+      "approvalPath": "",
+      "approvalDate": "",
+      "dosageForm": "",
+      "routeOfAdmin": "Sublingual"
+    },
+    {
+      "drugName": "abatacept",
+      "company": "Bristol-Myers Squibb Co",
+      "devCompany": "Bristol-Myers Squibb GmbH & Co KGaA",
+      "country": "Germany",
+      "brandName": "Orencia",
+      "indication": "Rheumatoid Arthritis",
+      "stage": "Approved Commercialized",
+      "specificPopulation": "",
+      "ageGroups": "",
+      "therapyLine": "",
+      "approvalPath": "",
+      "approvalDate": "",
+      "dosageForm": "",
+      "routeOfAdmin": "Intravenous"
+    },
+    {
+      "drugName": "abatacept",
+      "company": "Bristol-Myers Squibb Co",
+      "devCompany": "Bristol-Myers Squibb Russia",
+      "country": "Russia",
+      "brandName": "Orencia",
+      "indication": "Rheumatoid Arthritis",
+      "stage": "Approved Commercialized",
+      "specificPopulation": "",
+      "ageGroups": "",
+      "therapyLine": "",
+      "approvalPath": "",
+      "approvalDate": "",
+      "dosageForm": "",
+      "routeOfAdmin": "Intravenous"
+    },
+    {
+      "drugName": "abatacept",
+      "company": "Bristol-Myers Squibb Co",
+      "devCompany": "Bristol-Myers Squibb Pharmaceuticals Ltd",
+      "country": "United Kingdom",
+      "brandName": "Orencia",
+      "indication": "Psoriatic Arthritis",
+      "stage": "Approved Commercialized",
+      "specificPopulation": "Active Disease; Adults; Inadequate Response",
+      "ageGroups": "",
+      "therapyLine": "",
+      "approvalPath": "",
+      "approvalDate": "07/25/2017",
+      "dosageForm": "",
+      "routeOfAdmin": "Intravenous"
+    },
+    {
+      "drugName": "abatacept",
+      "company": "Bristol-Myers Squibb Co",
+      "devCompany": "Bristol-Myers Squibb Pharmaceuticals",
+      "country": "Austria",
+      "brandName": "Orencia",
+      "indication": "Rheumatoid Arthritis",
+      "stage": "Approved Commercialized",
+      "specificPopulation": "",
+      "ageGroups": "",
+      "therapyLine": "",
+      "approvalPath": "",
+      "approvalDate": "",
+      "dosageForm": "Solution",
+      "routeOfAdmin": "Intravenous"
+    },
+    {
+      "drugName": "abatacept",
+      "company": "Bristol-Myers Squibb Co",
+      "devCompany": "Bristol-Myers Squibb SA",
+      "country": "Switzerland",
+      "brandName": "Orencia",
+      "indication": "Rheumatoid Arthritis",
+      "stage": "Approved Commercialized",
+      "specificPopulation": "Adults; Inadequate Response",
+      "ageGroups": "",
+      "therapyLine": "",
+      "approvalPath": "",
+      "approvalDate": "03/15/2016",
+      "dosageForm": "",
+      "routeOfAdmin": "Intravenous"
+    },
+    {
+      "drugName": "abatacept",
+      "company": "Bristol-Myers Squibb Co",
+      "devCompany": "Bristol-Myers Squibb Pvt Ltd",
+      "country": "Australia",
+      "brandName": "Orencia",
+      "indication": "Psoriatic Arthritis",
+      "stage": "Approved Commercialized",
+      "specificPopulation": "",
+      "ageGroups": "",
+      "therapyLine": "",
+      "approvalPath": "",
+      "approvalDate": "",
+      "dosageForm": "",
+      "routeOfAdmin": "Intravenous"
+    },
+    {
+      "drugName": "abatacept",
+      "company": "Bristol-Myers Squibb Co",
+      "devCompany": "Bristol-Myers Squibb Israel",
+      "country": "Israel",
+      "brandName": "Orencia",
+      "indication": "Rheumatoid Arthritis",
+      "stage": "Approved Commercialized",
+      "specificPopulation": "Adolescents; Adults; Children",
+      "ageGroups": "6 Years and over",
+      "therapyLine": "",
+      "approvalPath": "",
+      "approvalDate": "",
+      "dosageForm": "",
+      "routeOfAdmin": "Intravenous"
+    },
+    {
+      "drugName": "abatacept",
+      "company": "Bristol-Myers Squibb Co",
+      "devCompany": "Bristol-Myers Squibb Pharma",
+      "country": "Italy",
+      "brandName": "Orencia",
+      "indication": "Rheumatoid Arthritis",
+      "stage": "Approved Commercialized",
+      "specificPopulation": "",
+      "ageGroups": "",
+      "therapyLine": "",
+      "approvalPath": "",
+      "approvalDate": "05/21/2007",
+      "dosageForm": "",
+      "routeOfAdmin": "Intravenous"
+    },
+    {
+      "drugName": "abatacept",
+      "company": "Bristol-Myers Squibb Co",
+      "devCompany": "Bristol-Myers Squibb",
+      "country": "New Zealand",
+      "brandName": "Orencia",
+      "indication": "Rheumatoid Arthritis",
+      "stage": "Approved Commercialized",
+      "specificPopulation": "",
+      "ageGroups": "",
+      "therapyLine": "",
+      "approvalPath": "",
+      "approvalDate": "10/27/2011",
+      "dosageForm": "",
+      "routeOfAdmin": "Intravenous"
+    },
+    {
+      "drugName": "abatacept",
+      "company": "Bristol-Myers Squibb Co",
+      "devCompany": "Bristol-Myers Squibb Denmark",
+      "country": "Denmark",
+      "brandName": "Orencia",
+      "indication": "Rheumatoid Arthritis",
+      "stage": "Approved Commercialized",
+      "specificPopulation": "",
+      "ageGroups": "",
+      "therapyLine": "",
+      "approvalPath": "",
+      "approvalDate": "",
+      "dosageForm": "Solution",
+      "routeOfAdmin": "Intravenous"
+    },
+    {
+      "drugName": "abatacept",
+      "company": "Bristol-Myers Squibb Co",
+      "devCompany": "Bristol-Myers Squibb Co",
+      "country": "Belgium",
+      "brandName": "Orencia",
+      "indication": "Rheumatoid Arthritis",
+      "stage": "Approved Commercialized",
+      "specificPopulation": "",
+      "ageGroups": "",
+      "therapyLine": "",
+      "approvalPath": "",
+      "approvalDate": "",
+      "dosageForm": "",
+      "routeOfAdmin": "Intravenous"
+    },
+    {
+      "drugName": "abatacept",
+      "company": "Bristol-Myers Squibb Co",
+      "devCompany": "Bristol-Myers Squibb South Africa",
+      "country": "South Africa",
+      "brandName": "Orencia",
+      "indication": "Rheumatoid Arthritis",
+      "stage": "Approved Commercialized",
+      "specificPopulation": "",
+      "ageGroups": "",
+      "therapyLine": "",
+      "approvalPath": "",
+      "approvalDate": "",
+      "dosageForm": "",
+      "routeOfAdmin": "Intravenous"
+    },
+    {
+      "drugName": "abatacept",
+      "company": "Bristol-Myers Squibb Co",
+      "devCompany": "Bristol-Myers Squibb Co",
+      "country": "United States",
+      "brandName": "Orencia",
+      "indication": "Rheumatoid Arthritis",
+      "stage": "Approved Commercialized",
+      "specificPopulation": "Active Disease; Adults; Inadequate Response",
+      "ageGroups": "18 Years and over",
+      "therapyLine": "",
+      "approvalPath": "BLA - 351 (a)",
+      "approvalDate": "12/23/2005",
+      "dosageForm": "",
+      "routeOfAdmin": "Intravenous"
+    },
+    {
+      "drugName": "abatacept",
+      "company": "Bristol-Myers Squibb Co",
+      "devCompany": "Bristol-Myers Squibb KK",
+      "country": "Japan",
+      "brandName": "Orencia",
+      "indication": "Rheumatoid Arthritis",
+      "stage": "Approved Commercialized",
+      "specificPopulation": "Inadequate Response to Methotrexate",
+      "ageGroups": "",
+      "therapyLine": "Second Line Therapy",
+      "approvalPath": "",
+      "approvalDate": "07/23/2010",
+      "dosageForm": "",
+      "routeOfAdmin": "Intravenous"
+    },
+    {
+      "drugName": "abatacept",
+      "company": "Bristol-Myers Squibb Co",
+      "devCompany": "Bristol-Myers Squibb Co",
+      "country": "Belgium",
+      "brandName": "Orencia",
+      "indication": "Psoriatic Arthritis",
+      "stage": "Approved Commercialized",
+      "specificPopulation": "",
+      "ageGroups": "",
+      "therapyLine": "",
+      "approvalPath": "",
+      "approvalDate": "",
+      "dosageForm": "",
+      "routeOfAdmin": "Intravenous"
+    },
+    {
+      "drugName": "abatacept",
+      "company": "Bristol-Myers Squibb Co",
+      "devCompany": "Bristol-Myers Squibb Farmaceutica",
+      "country": "Brazil",
+      "brandName": "Orencia",
+      "indication": "Psoriatic Arthritis",
+      "stage": "Approved Commercialized",
+      "specificPopulation": "",
+      "ageGroups": "",
+      "therapyLine": "",
+      "approvalPath": "",
+      "approvalDate": "01/29/2018",
+      "dosageForm": "",
+      "routeOfAdmin": "Intravenous"
+    },
+    {
+      "drugName": "abatacept",
+      "company": "Bristol-Myers Squibb Co",
+      "devCompany": "Bristol-Myers Squibb KK",
+      "country": "Japan",
+      "brandName": "Orencia",
+      "indication": "Rheumatoid Arthritis",
+      "stage": "Approved Commercialized",
+      "specificPopulation": "Inadequate Response",
+      "ageGroups": "",
+      "therapyLine": "",
+      "approvalPath": "",
+      "approvalDate": "02/21/2020",
+      "dosageForm": "",
+      "routeOfAdmin": "Intravenous"
+    },
+    {
+      "drugName": "abatacept",
+      "company": "Bristol-Myers Squibb Co",
+      "devCompany": "Bristol-Myers Squibb Pharma",
+      "country": "Spain",
+      "brandName": "Orencia",
+      "indication": "Rheumatoid Arthritis",
+      "stage": "Approved Commercialized",
+      "specificPopulation": "",
+      "ageGroups": "",
+      "therapyLine": "",
+      "approvalPath": "",
+      "approvalDate": "",
+      "dosageForm": "",
+      "routeOfAdmin": "Intravenous"
+    },
+    {
+      "drugName": "abatacept",
+      "company": "Bristol-Myers Squibb Co",
+      "devCompany": "Bristol-Myers Squibb SAS",
+      "country": "France",
+      "brandName": "Orencia",
+      "indication": "Rheumatoid Arthritis",
+      "stage": "Approved Commercialized",
+      "specificPopulation": "",
+      "ageGroups": "",
+      "therapyLine": "",
+      "approvalPath": "",
+      "approvalDate": "",
+      "dosageForm": "",
+      "routeOfAdmin": "Intravenous"
+    },
+    {
+      "drugName": "abatacept",
+      "company": "Bristol-Myers Squibb Co",
+      "devCompany": "Bristol-Myers Squibb Canada",
+      "country": "Canada",
+      "brandName": "Orencia",
+      "indication": "Juvenile Rheumatoid Arthritis",
+      "stage": "Approved Commercialized",
+      "specificPopulation": "Active Disease; Moderate to Severe",
+      "ageGroups": "6 Years and over",
+      "therapyLine": "",
+      "approvalPath": "",
+      "approvalDate": "07/11/2008",
+      "dosageForm": "",
+      "routeOfAdmin": "Intravenous"
+    },
+    {
+      "drugName": "abatacept",
+      "company": "Bristol-Myers Squibb Co",
+      "devCompany": "Bristol-Myers Squibb Pvt Ltd",
+      "country": "Austria",
+      "brandName": "Orencia",
+      "indication": "Psoriatic Arthritis",
+      "stage": "Approved Commercialized",
+      "specificPopulation": "",
+      "ageGroups": "",
+      "therapyLine": "",
+      "approvalPath": "",
+      "approvalDate": "",
+      "dosageForm": "Solution",
+      "routeOfAdmin": "Intravenous"
+    },
+    {
+      "drugName": "abatacept",
+      "company": "Bristol-Myers Squibb Co",
+      "devCompany": "Bristol-Myers Squibb India",
+      "country": "India",
+      "brandName": "Orencia",
+      "indication": "Rheumatoid Arthritis",
+      "stage": "Approved Commercialized",
+      "specificPopulation": "",
+      "ageGroups": "",
+      "therapyLine": "",
+      "approvalPath": "",
+      "approvalDate": "",
+      "dosageForm": "",
+      "routeOfAdmin": "Intravenous"
+    }
+  ],
+  "REVIEW_DESIGNATION_ROWS": [
+    {
+      "drugName": "177Lu-Satoreotide",
+      "brandName": "SOMther",
+      "company": "Ipsen SA",
+      "designation": "Orphan Drug Designation",
+      "status": "Designated",
+      "designationDate": "10/14/2016",
+      "approvalDate": "",
+      "indication": "Neuroendocrine Gastroenteropancreatic Tumors",
+      "pdufaDate": ""
+    },
+    {
+      "drugName": "1D-09C3",
+      "brandName": "",
+      "company": "Agennix AG (Inoperative)",
+      "designation": "Orphan Drug Designation",
+      "status": "Designated/Withdrawn",
+      "designationDate": "02/28/2006",
+      "approvalDate": "",
+      "indication": "B-Cell Chronic Lymphocytic Leukemia",
+      "pdufaDate": ""
+    },
+    {
+      "drugName": "1D-09C3",
+      "brandName": "",
+      "company": "Agennix AG (Inoperative)",
+      "designation": "Orphan Drug Designation",
+      "status": "Designated/Withdrawn",
+      "designationDate": "01/24/2006",
+      "approvalDate": "",
+      "indication": "B-Cell Chronic Lymphocytic Leukemia",
+      "pdufaDate": ""
+    },
+    {
+      "drugName": "1D-09C3",
+      "brandName": "",
+      "company": "Agennix AG (Inoperative)",
+      "designation": "Orphan Drug Designation",
+      "status": "Designated/Withdrawn",
+      "designationDate": "06/16/2005",
+      "approvalDate": "",
+      "indication": "B-Cell Chronic Lymphocytic Leukemia",
+      "pdufaDate": ""
+    },
+    {
+      "drugName": "1D-11",
+      "brandName": "",
+      "company": "Genzyme Corp",
+      "designation": "Orphan Drug Designation",
+      "status": "Designated/Withdrawn",
+      "designationDate": "04/08/1996",
+      "approvalDate": "",
+      "indication": "Cystic Fibrosis",
+      "pdufaDate": ""
+    },
+    {
+      "drugName": "2X-111",
+      "brandName": "",
+      "company": "Allarity Therapeutics A/S",
+      "designation": "Orphan Drug Designation",
+      "status": "Designated",
+      "designationDate": "08/16/2010",
+      "approvalDate": "",
+      "indication": "Recurrent Malignant Glioma",
+      "pdufaDate": ""
+    },
+    {
+      "drugName": "2X-111",
+      "brandName": "",
+      "company": "Allarity Therapeutics A/S",
+      "designation": "Orphan Drug Designation",
+      "status": "Designated/Withdrawn",
+      "designationDate": "09/20/2010",
+      "approvalDate": "",
+      "indication": "Recurrent Malignant Glioma",
+      "pdufaDate": ""
+    },
+    {
+      "drugName": "9-ING41",
+      "brandName": "",
+      "company": "Actuate Therapeutics Inc",
+      "designation": "Orphan Drug Designation",
+      "status": "Designated",
+      "designationDate": "03/29/2016",
+      "approvalDate": "",
+      "indication": "Glioblastoma Multiforme",
+      "pdufaDate": ""
+    },
+    {
+      "drugName": "AAA-617",
+      "brandName": "",
+      "company": "Novartis AG",
+      "designation": "Breakthrough Therapy",
+      "status": "Designated/Approved",
+      "designationDate": "06/16/2021",
+      "approvalDate": "03/23/2022",
+      "indication": "Metastatic Hormone Refractory Prostate Cancer",
+      "pdufaDate": ""
+    },
+    {
+      "drugName": "AAA-617",
+      "brandName": "",
+      "company": "Novartis AG",
+      "designation": "Priority Review",
+      "status": "Designated/Approved",
+      "designationDate": "",
+      "approvalDate": "03/23/2022",
+      "indication": "Metastatic Hormone Refractory Prostate Cancer",
+      "pdufaDate": "03/31/2022"
+    },
+    {
+      "drugName": "AAV-AQP1",
+      "brandName": "",
+      "company": "MeiraGTx Holdings Plc",
+      "designation": "Orphan Drug Designation",
+      "status": "Designated",
+      "designationDate": "05/03/2013",
+      "approvalDate": "",
+      "indication": "Xerostomia",
+      "pdufaDate": ""
+    },
+    {
+      "drugName": "AAV-RPGR",
+      "brandName": "",
+      "company": "MeiraGTx Holdings Plc",
+      "designation": "Orphan Drug Designation",
+      "status": "Designated",
+      "designationDate": "11/29/2016",
+      "approvalDate": "",
+      "indication": "Retinitis Pigmentosa",
+      "pdufaDate": ""
+    },
+    {
+      "drugName": "AAV-RPGR",
+      "brandName": "",
+      "company": "MeiraGTx Holdings Plc",
+      "designation": "Orphan Drug Designation",
+      "status": "Designated",
+      "designationDate": "08/31/2016",
+      "approvalDate": "",
+      "indication": "Retinitis Pigmentosa",
+      "pdufaDate": ""
+    },
+    {
+      "drugName": "AB-201",
+      "brandName": "",
+      "company": "ARCA biopharma Inc",
+      "designation": "Orphan Drug Designation",
+      "status": "Designated",
+      "designationDate": "12/08/2014",
+      "approvalDate": "",
+      "indication": "Cardiomyopathy",
+      "pdufaDate": ""
+    },
+    {
+      "drugName": "abagovomab",
+      "brandName": "",
+      "company": "A. Menarini Industrie Farmaceutiche Riunite Srl",
+      "designation": "Orphan Drug Designation",
+      "status": "Designated/Withdrawn",
+      "designationDate": "11/25/2003",
+      "approvalDate": "",
+      "indication": "Epithelial Ovarian Cancer",
+      "pdufaDate": ""
+    },
+    {
+      "drugName": "abagovomab",
+      "brandName": "",
+      "company": "A. Menarini Industrie Farmaceutiche Riunite Srl",
+      "designation": "Orphan Drug Designation",
+      "status": "Designated/Withdrawn",
+      "designationDate": "07/09/2003",
+      "approvalDate": "",
+      "indication": "Epithelial Ovarian Cancer",
+      "pdufaDate": ""
+    },
+    {
+      "drugName": "abaloparatide",
+      "brandName": "Tymlos",
+      "company": "Radius Health Inc",
+      "designation": "Standard Review",
+      "status": "Designated/Approved",
+      "designationDate": "07/12/2016",
+      "approvalDate": "04/28/2017",
+      "indication": "Post Menopausal Osteoporosis",
+      "pdufaDate": "06/30/2017"
+    },
+    {
+      "drugName": "abatacept",
+      "brandName": "Orencia",
+      "company": "Bristol-Myers Squibb Co",
+      "designation": "Orphan Drug Designation",
+      "status": "Designated",
+      "designationDate": "02/22/2017",
+      "approvalDate": "",
+      "indication": "Giant Cell Arteritis, Rheumatoid Arthritis",
+      "pdufaDate": ""
+    },
+    {
+      "drugName": "abatacept",
+      "brandName": "Orencia",
+      "company": "Bristol-Myers Squibb Co",
+      "designation": "Priority Review",
+      "status": "Designated/Approved",
+      "designationDate": "",
+      "approvalDate": "12/23/2005",
+      "indication": "Giant Cell Arteritis, Rheumatoid Arthritis",
+      "pdufaDate": "12/31/2005"
+    },
+    {
+      "drugName": "abatacept",
+      "brandName": "Orencia",
+      "company": "Bristol-Myers Squibb Co",
+      "designation": "Fast Track Designation",
+      "status": "Designated/Approved",
+      "designationDate": "12/23/2004",
+      "approvalDate": "11/23/2005",
+      "indication": "Giant Cell Arteritis, Rheumatoid Arthritis",
+      "pdufaDate": ""
+    },
+    {
+      "drugName": "ABBV-4083",
+      "brandName": "",
+      "company": "AbbVie Inc",
+      "designation": "Orphan Drug Designation",
+      "status": "Designated",
+      "designationDate": "06/08/2017",
+      "approvalDate": "",
+      "indication": "Elephantiasis, Onchocerciasis",
+      "pdufaDate": ""
+    }
+  ],
+  "DRUG_EXPIRY_ROWS": [
+    {
+      "drugName": "3K3A-APC",
+      "brandName": "",
+      "country": "United States",
+      "patentExpiry": "05/03/2026",
+      "patentNumber": "US9192657",
+      "patentType": "Composition"
+    },
+    {
+      "drugName": "3K3A-APC",
+      "brandName": "",
+      "country": "Japan",
+      "patentExpiry": "",
+      "patentNumber": "JP2010508031",
+      "patentType": "Composition"
+    },
+    {
+      "drugName": "3K3A-APC",
+      "brandName": "",
+      "country": "France",
+      "patentExpiry": "07/08/2024",
+      "patentNumber": "FR1651252",
+      "patentType": "Composition"
+    },
+    {
+      "drugName": "3K3A-APC",
+      "brandName": "",
+      "country": "Spain",
+      "patentExpiry": "11/26/2014",
+      "patentNumber": "ES1651252",
+      "patentType": "Composition"
+    },
+    {
+      "drugName": "3K3A-APC",
+      "brandName": "",
+      "country": "Italy",
+      "patentExpiry": "11/26/2014",
+      "patentNumber": "IT1651252",
+      "patentType": "Composition"
+    },
+    {
+      "drugName": "3K3A-APC",
+      "brandName": "",
+      "country": "European Union",
+      "patentExpiry": "07/08/2024",
+      "patentNumber": "EP1651252",
+      "patentType": "Composition"
+    },
+    {
+      "drugName": "3K3A-APC",
+      "brandName": "",
+      "country": "United States",
+      "patentExpiry": "07/08/2024",
+      "patentNumber": "US7498305",
+      "patentType": "Method of Use"
+    },
+    {
+      "drugName": "3K3A-APC",
+      "brandName": "",
+      "country": "Japan",
+      "patentExpiry": "07/08/2024",
+      "patentNumber": "JP4986618",
+      "patentType": "Composition"
+    },
+    {
+      "drugName": "3K3A-APC",
+      "brandName": "",
+      "country": "European Union",
+      "patentExpiry": "10/30/2027",
+      "patentNumber": "EP2086568",
+      "patentType": "Composition"
+    },
+    {
+      "drugName": "3K3A-APC",
+      "brandName": "",
+      "country": "United Kingdom",
+      "patentExpiry": "07/08/2024",
+      "patentNumber": "GB1651252",
+      "patentType": "Composition"
+    },
+    {
+      "drugName": "3K3A-APC",
+      "brandName": "",
+      "country": "Germany",
+      "patentExpiry": "07/08/2024",
+      "patentNumber": "DE1651252",
+      "patentType": "Composition"
+    },
+    {
+      "drugName": "765-IGFMTX",
+      "brandName": "",
+      "country": "Japan",
+      "patentExpiry": "",
+      "patentNumber": "JP2017503862",
+      "patentType": "Composition"
+    },
+    {
+      "drugName": "765-IGFMTX",
+      "brandName": "",
+      "country": "Germany",
+      "patentExpiry": "01/12/2035",
+      "patentNumber": "DE3094339",
+      "patentType": "Composition"
+    },
+    {
+      "drugName": "765-IGFMTX",
+      "brandName": "",
+      "country": "Italy",
+      "patentExpiry": "01/12/2035",
+      "patentNumber": "IT3094339",
+      "patentType": "Composition"
+    },
+    {
+      "drugName": "765-IGFMTX",
+      "brandName": "",
+      "country": "European Union",
+      "patentExpiry": "01/12/2035",
+      "patentNumber": "EP3094339",
+      "patentType": "Composition"
+    },
+    {
+      "drugName": "765-IGFMTX",
+      "brandName": "",
+      "country": "United States",
+      "patentExpiry": "01/12/2035",
+      "patentNumber": "US9801923",
+      "patentType": "Active Ingredient"
+    },
+    {
+      "drugName": "765-IGFMTX",
+      "brandName": "",
+      "country": "United Kingdom",
+      "patentExpiry": "01/12/2035",
+      "patentNumber": "GB3094339",
+      "patentType": "Composition"
+    },
+    {
+      "drugName": "765-IGFMTX",
+      "brandName": "",
+      "country": "France",
+      "patentExpiry": "01/12/2035",
+      "patentNumber": "FR3094339",
+      "patentType": "Composition"
+    }
+  ],
+  "SALES_FORECAST_BASE_ROWS": [
+    {
+      "drugName": "eculizumab-aeeb",
+      "company": "Amgen Inc",
+      "country": "Global",
+      "brandName": "BKEMV",
+      "keyTherapyArea": "Central Nervous System",
+      "patentExpiryDate": "",
+      "sales": {
+        "2018": 0,
+        "2019": 0,
+        "2020": 0,
+        "2021": 0,
+        "2022": 0,
+        "2023": 7,
+        "2024": 36,
+        "2025": 136,
+        "2026": 212,
+        "2027": 282,
+        "2028": 334
+      }
+    },
+    {
+      "drugName": "eculizumab-aeeb",
+      "company": "Amgen Inc",
+      "country": "United States",
+      "brandName": "BKEMV",
+      "keyTherapyArea": "Central Nervous System",
+      "patentExpiryDate": "",
+      "sales": {
+        "2018": 0,
+        "2019": 0,
+        "2020": 0,
+        "2021": 0,
+        "2022": 0,
+        "2023": 5,
+        "2024": 25,
+        "2025": 97,
+        "2026": 151,
+        "2027": 201,
+        "2028": 238
+      }
+    },
+    {
+      "drugName": "eculizumab-aeeb",
+      "company": "Amgen Inc",
+      "country": "Rest Of World",
+      "brandName": "BKEMV",
+      "keyTherapyArea": "Central Nervous System",
+      "patentExpiryDate": "",
+      "sales": {
+        "2018": 0,
+        "2019": 0,
+        "2020": 0,
+        "2021": 0,
+        "2022": 0,
+        "2023": 2,
+        "2024": 10,
+        "2025": 39,
+        "2026": 61,
+        "2027": 81,
+        "2028": 96
+      }
+    }
+  ],
+  "TRIALS": [
+    {
+      "nctId": "NCT01295827",
+      "trialTitle": "A Study of Pembrolizumab (MK-3475) in Participants With Progressive Locally Advanced or Metastatic Carcinoma, Melanoma, or Non-small Cell Lung Carcinoma (P07990/MK-3475-001/KEYNOTE-001)",
+      "officialTitle": "A Phase Ib Multi-Cohort Study of Pembrolizumab (MK-3475) in Subjects With Advanced Solid Tumors",
+      "status": "Terminated",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Merck Sharp & Dohme LLC",
+      "funder": "INDUSTRY",
+      "startDate": "04-Mar-11",
+      "primaryCompletionDate": "05-Nov-18",
+      "completionDate": "11-Dec-18",
+      "plannedSubjects": 1260,
+      "enrolledSubjects": 1260,
+      "gender": "ALL",
+      "minAge": "18 Years",
+      "maxAge": "—",
+      "countries": [
+        "United States",
+        "United Kingdom",
+        "Australia",
+        "France",
+        "Germany"
+      ],
+      "phase": "Phase I",
+      "interventionType": "BIOLOGICAL",
+      "drugName": "Pembrolizumab",
+      "meshCondition": "Cancer, Solid Tumor",
+      "keywords": [
+        "Melanoma",
+        "Carcinoma",
+        "PD-1",
+        "PD-L1",
+        "Metastatic cancer"
+      ],
+      "hasResults": true,
+      "resultsPostedDate": "13-Dec-19",
+      "resultsUrl": "https://clinicaltrials.gov/study/NCT01295827",
+      "trialDurationMonths": 93,
+      "healthyVolunteers": false,
+      "collaborator": "",
+      "addedDate": "10-Feb-11",
+      "updatedDate": "22-Nov-19",
+      "lastUpdated": "19-Nov-25",
+      "endpointClassification": "Outcomes, positive",
+      "trialOutcome": "KEYNOTE-001 demonstrated positive outcomes for pembrolizumab in advanced melanoma and NSCLC, with durable responses and manageable safety profiles as reported in multiple publications."
+    },
+    {
+      "nctId": "NCT00000105",
+      "trialTitle": "Vaccination With Tetanus and KLH to Assess Immune Responses.",
+      "officialTitle": "Vaccination With Tetanus Toxoid and KLH to Assess Immune Responses.",
+      "status": "Terminated",
+      "studyType": "OBSERVATIONAL",
+      "sponsor": "Masonic Cancer Center, University of Minnesota",
+      "funder": "Other",
+      "startDate": "01-Jan-95",
+      "primaryCompletionDate": "01-Jan-00",
+      "completionDate": "01-Jan-00",
+      "plannedSubjects": 40,
+      "enrolledSubjects": 38,
+      "gender": "ALL",
+      "minAge": "18 Years",
+      "maxAge": "65 Years",
+      "countries": [
+        "United States"
+      ],
+      "phase": "Phase II",
+      "interventionType": "BIOLOGICAL",
+      "drugName": "Tetanus Toxoid Vaccine",
+      "meshCondition": "Immune Response",
+      "keywords": [
+        "Tetanus",
+        "KLH",
+        "Immune Response",
+        "Vaccination"
+      ],
+      "hasResults": false,
+      "resultsPostedDate": null,
+      "resultsUrl": null,
+      "trialDurationMonths": 60,
+      "healthyVolunteers": true,
+      "collaborator": "",
+      "addedDate": "27-Oct-99",
+      "updatedDate": "01-Jan-01",
+      "lastUpdated": "01-Jan-01",
+      "endpointClassification": "—",
+      "trialOutcome": "No results posted."
+    },
+    {
+      "nctId": "NCT00000106",
+      "trialTitle": "41.8 Degree Centigrade Whole Body Hyperthermia for the Treatment of Rheumatoid Diseases",
+      "officialTitle": "A Study of Whole Body Hyperthermia for Rheumatoid Diseases",
+      "status": "Unknown status",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "National Center for Research Resources (NCRR)",
+      "funder": "NIH",
+      "startDate": "01-Jan-96",
+      "primaryCompletionDate": "01-Jan-02",
+      "completionDate": "01-Jan-02",
+      "plannedSubjects": 50,
+      "enrolledSubjects": 45,
+      "gender": "ALL",
+      "minAge": "21 Years",
+      "maxAge": "70 Years",
+      "countries": [
+        "United States"
+      ],
+      "phase": "Phase II",
+      "interventionType": "DEVICE",
+      "drugName": "Hyperthermia System",
+      "meshCondition": "Rheumatoid Arthritis",
+      "keywords": [
+        "Hyperthermia",
+        "Rheumatoid",
+        "Arthritis"
+      ],
+      "hasResults": false,
+      "resultsPostedDate": null,
+      "resultsUrl": null,
+      "trialDurationMonths": 72,
+      "healthyVolunteers": false,
+      "collaborator": "",
+      "addedDate": "27-Oct-99",
+      "updatedDate": "01-Jan-02",
+      "lastUpdated": "01-Jan-02",
+      "endpointClassification": "—",
+      "trialOutcome": "No results posted."
+    },
+    {
+      "nctId": "NCT02477397",
+      "trialTitle": "A Study of Dupilumab in Patients With Moderate to Severe Chronic Obstructive Pulmonary Disease (COPD)",
+      "officialTitle": "A Randomized, Double-Blind, Placebo-Controlled Study of Dupilumab in Patients With COPD",
+      "status": "Completed",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Sanofi",
+      "funder": "INDUSTRY",
+      "startDate": "15-Jul-15",
+      "primaryCompletionDate": "10-Mar-19",
+      "completionDate": "10-Apr-19",
+      "plannedSubjects": 210,
+      "enrolledSubjects": 210,
+      "gender": "ALL",
+      "minAge": "40 Years",
+      "maxAge": "80 Years",
+      "countries": [
+        "United States",
+        "Germany",
+        "France",
+        "Canada",
+        "Japan"
+      ],
+      "phase": "Phase II",
+      "interventionType": "BIOLOGICAL",
+      "drugName": "Dupilumab",
+      "meshCondition": "COPD, Pulmonary Disease",
+      "keywords": [
+        "COPD",
+        "Dupilumab",
+        "IL-4",
+        "Eosinophil",
+        "FEV1"
+      ],
+      "hasResults": true,
+      "resultsPostedDate": "01-Jun-20",
+      "resultsUrl": "https://clinicaltrials.gov/study/NCT02477397",
+      "trialDurationMonths": 45,
+      "healthyVolunteers": false,
+      "collaborator": "Regeneron Pharmaceuticals",
+      "addedDate": "20-Jun-15",
+      "updatedDate": "15-May-20",
+      "lastUpdated": "01-Nov-25",
+      "endpointClassification": "Outcomes, positive",
+      "trialOutcome": "Dupilumab significantly reduced exacerbations and improved FEV1 in COPD patients with elevated eosinophils."
+    },
+    {
+      "nctId": "NCT05946044",
+      "trialTitle": "Efficacy and Safety of Tezepelumab in Adults With Severe Uncontrolled Asthma With or Without Nasal Polyposis",
+      "officialTitle": "A Phase III Randomized, Double-Blind, Placebo-Controlled Study of Tezepelumab in Adults With Severe Asthma",
+      "status": "Recruiting",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "AstraZeneca",
+      "funder": "INDUSTRY",
+      "startDate": "01-Aug-23",
+      "primaryCompletionDate": "01-Dec-26",
+      "completionDate": "01-Mar-27",
+      "plannedSubjects": 1200,
+      "enrolledSubjects": 780,
+      "gender": "ALL",
+      "minAge": "18 Years",
+      "maxAge": "75 Years",
+      "countries": [
+        "United States",
+        "Australia",
+        "United Kingdom"
+      ],
+      "phase": "Phase III",
+      "interventionType": "BIOLOGICAL",
+      "drugName": "Tezepelumab",
+      "meshCondition": "Asthma, Nasal Polyps",
+      "keywords": [
+        "Tezepelumab",
+        "Asthma",
+        "TSLP",
+        "Nasal Polyposis",
+        "Eosinophil"
+      ],
+      "hasResults": false,
+      "resultsPostedDate": null,
+      "resultsUrl": null,
+      "trialDurationMonths": 43,
+      "healthyVolunteers": false,
+      "collaborator": "Amgen",
+      "addedDate": "25-Jul-23",
+      "updatedDate": "15-Jan-25",
+      "lastUpdated": "10-Apr-25",
+      "endpointClassification": "—",
+      "trialOutcome": "Ongoing — no results yet."
+    }
+  ],
+  "COUNTRIES": [
+    {
+      "id": 1,
+      "name": "United States",
+      "iso": "US",
+      "flag": "🇺🇸",
+      "region": "North America",
+      "subRegion": "Northern America",
+      "regulator": "FDA",
+      "regulatorFull": "Food and Drug Administration",
+      "regulatorUrl": "https://www.fda.gov",
+      "currency": "USD",
+      "gdp": 27360,
+      "healthcareSpend": 4.5,
+      "healthcareSpendPct": 16.9,
+      "population": 335.9,
+      "approvedDrugs": 14200,
+      "activeTrials": 42800,
+      "companiesHQ": 1840,
+      "marketSize2024": 680,
+      "marketSize2030": 890,
+      "cagr": 4.6,
+      "genericPenetration": "92%",
+      "biosimilarPenetration": "34%",
+      "patientAccessScore": 8.7,
+      "innovationIndex": 9.4,
+      "approvalPathways": [
+        "NDA",
+        "BLA",
+        "ANDA",
+        "505(b)(2)",
+        "Accelerated Approval",
+        "Breakthrough Therapy",
+        "Fast Track",
+        "Priority Review",
+        "REMS"
+      ],
+      "topTherapyAreas": [
+        "Oncology",
+        "Immunology",
+        "Neurology",
+        "Cardiovascular",
+        "Rare Diseases"
+      ],
+      "recentApprovals": [
+        {
+          "drug": "dupilumab",
+          "brand": "Dupixent",
+          "company": "Sanofi",
+          "date": "26-May-2020",
+          "indication": "Atopic Dermatitis (6-11 yrs)",
+          "pathway": "BLA/Priority Review"
+        },
+        {
+          "drug": "pembrolizumab",
+          "brand": "Keytruda",
+          "company": "Merck",
+          "date": "19-Jan-2024",
+          "indication": "NSCLC (PD-L1 high)",
+          "pathway": "BLA/Priority Review"
+        },
+        {
+          "drug": "lecanemab",
+          "brand": "Leqembi",
+          "company": "Eisai/Biogen",
+          "date": "06-Jul-2023",
+          "indication": "Alzheimer's Disease",
+          "pathway": "BLA/Accelerated Approval"
+        },
+        {
+          "drug": "semaglutide",
+          "brand": "Wegovy",
+          "company": "Novo Nordisk",
+          "date": "04-Mar-2021",
+          "indication": "Chronic Weight Management",
+          "pathway": "NDA/Priority Review"
+        },
+        {
+          "drug": "tezepelumab",
+          "brand": "Tezspire",
+          "company": "AstraZeneca",
+          "date": "17-Dec-2021",
+          "indication": "Severe Asthma",
+          "pathway": "BLA/Priority Review"
+        }
+      ],
+      "activeTrialsList": [
+        {
+          "nctId": "NCT01295827",
+          "title": "KEYNOTE-001 Pembrolizumab in Advanced Solid Tumors",
+          "phase": "Phase I",
+          "sponsor": "Merck",
+          "status": "Terminated",
+          "enrolled": 1260
+        },
+        {
+          "nctId": "NCT05946044",
+          "title": "Tezepelumab in Severe Asthma with Nasal Polyposis",
+          "phase": "Phase III",
+          "sponsor": "AstraZeneca",
+          "status": "Recruiting",
+          "enrolled": 780
+        },
+        {
+          "nctId": "NCT04365387",
+          "title": "Nemolizumab in Atopic Dermatitis",
+          "phase": "Phase III",
+          "sponsor": "Galderma",
+          "status": "Completed",
+          "enrolled": 1728
+        },
+        {
+          "nctId": "NCT04939949",
+          "title": "Tarlatamab in Small Cell Lung Cancer",
+          "phase": "Phase II",
+          "sponsor": "Amgen",
+          "status": "Completed",
+          "enrolled": 220
+        }
+      ],
+      "trialSites": [
+        {
+          "name": "Memorial Sloan Kettering Cancer Center",
+          "city": "New York",
+          "state": "NY",
+          "trials": 842
+        },
+        {
+          "name": "MD Anderson Cancer Center",
+          "city": "Houston",
+          "state": "TX",
+          "trials": 731
+        },
+        {
+          "name": "Mayo Clinic",
+          "city": "Rochester",
+          "state": "MN",
+          "trials": 612
+        },
+        {
+          "name": "Johns Hopkins Hospital",
+          "city": "Baltimore",
+          "state": "MD",
+          "trials": 534
+        },
+        {
+          "name": "Massachusetts General Hospital",
+          "city": "Boston",
+          "state": "MA",
+          "trials": 498
+        }
+      ],
+      "topCompanies": [
+        {
+          "name": "Merck & Co",
+          "ticker": "MRK",
+          "revenue": 63.6,
+          "hq": "Rahway, NJ",
+          "employees": 69000,
+          "pipeline": 95
+        },
+        {
+          "name": "Johnson & Johnson",
+          "ticker": "JNJ",
+          "revenue": 88.8,
+          "hq": "New Brunswick, NJ",
+          "employees": 141700,
+          "pipeline": 112
+        },
+        {
+          "name": "AbbVie",
+          "ticker": "ABBV",
+          "revenue": 56.3,
+          "hq": "North Chicago, IL",
+          "employees": 50000,
+          "pipeline": 87
+        },
+        {
+          "name": "Bristol-Myers Squibb",
+          "ticker": "BMY",
+          "revenue": 47.2,
+          "hq": "Princeton, NJ",
+          "employees": 34000,
+          "pipeline": 78
+        },
+        {
+          "name": "Pfizer",
+          "ticker": "PFE",
+          "revenue": 58.5,
+          "hq": "New York, NY",
+          "employees": 88000,
+          "pipeline": 108
+        }
+      ],
+      "topDiseases": [
+        {
+          "name": "Diabetes",
+          "patients": 37400,
+          "marketSize": 65.2,
+          "growth": "+6.8%"
+        },
+        {
+          "name": "Oncology",
+          "patients": 18100,
+          "marketSize": 95.4,
+          "growth": "+10.2%"
+        },
+        {
+          "name": "Cardiovascular",
+          "patients": 92600,
+          "marketSize": 52.1,
+          "growth": "+5.1%"
+        },
+        {
+          "name": "Atopic Dermatitis",
+          "patients": 16800,
+          "marketSize": 8.9,
+          "growth": "+14.2%"
+        },
+        {
+          "name": "Alzheimer's",
+          "patients": 6700,
+          "marketSize": 5.8,
+          "growth": "+22.1%"
+        }
+      ],
+      "recentDeals": [
+        {
+          "type": "M&A",
+          "parties": "Eli Lilly → Morphic Therapeutic",
+          "value": 3200,
+          "date": "Feb-2026",
+          "drug": "MORF-057"
+        },
+        {
+          "type": "License",
+          "parties": "AstraZeneca ← Keymed Biosciences",
+          "value": 1850,
+          "date": "Apr-2026",
+          "drug": "CM310"
+        },
+        {
+          "type": "Co-Dev",
+          "parties": "AstraZeneca + Daiichi Sankyo",
+          "value": 6000,
+          "date": "Feb-2026",
+          "drug": "ADC portfolio"
+        }
+      ],
+      "pricingPolicy": "Market-based pricing; IRA drug price negotiation since 2022; Medicare Part D reform",
+      "reimbursementSystem": "Mixed: Medicare (federal), Medicaid (state/federal), private insurance, PBMs",
+      "patentExtension": "Hatch-Waxman: 5-yr NCE exclusivity; 12-yr biologics exclusivity; Patent Term Extension",
+      "regulatoryTimeline": "Standard: 10-12 months; Priority: 6 months; Breakthrough: expedited rolling review",
+      "keyRegulations": [
+        "21st Century Cures Act",
+        "PDUFA VIII",
+        "Inflation Reduction Act (IRA)",
+        "FDORA 2022"
+      ],
+      "marketAccess": "High — established PBM/payer infrastructure; biosimilar uptake increasing post-IRA",
+      "manufacturingSites": 847,
+      "exportValue": 84.2,
+      "importValue": 128.6,
+      "topExportDrugs": [
+        "Keytruda",
+        "Humira",
+        "Dupixent",
+        "Eliquis",
+        "Ozempic"
+      ],
+      "newsItems": [
+        {
+          "date": "02-May-2026",
+          "headline": "FDA Approves Amlitelimab for Moderate-Severe AD in Adults",
+          "category": "Approval",
+          "priority": "High"
+        },
+        {
+          "date": "28-Apr-2026",
+          "headline": "IRA Drug Price Negotiation Round 3: 15 New Drugs Selected",
+          "category": "Policy",
+          "priority": "High"
+        },
+        {
+          "date": "15-Apr-2026",
+          "headline": "FDA Breakthrough Designation for Novel KRAS G12C Inhibitor",
+          "category": "Designation",
+          "priority": "Medium"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Germany",
+      "iso": "DE",
+      "flag": "🇩🇪",
+      "region": "Europe",
+      "subRegion": "Western Europe",
+      "regulator": "BfArM",
+      "regulatorFull": "Federal Institute for Drugs and Medical Devices",
+      "regulatorUrl": "https://www.bfarm.de",
+      "currency": "EUR",
+      "gdp": 4456,
+      "healthcareSpend": 0.44,
+      "healthcareSpendPct": 12.8,
+      "population": 83.2,
+      "approvedDrugs": 4800,
+      "activeTrials": 8200,
+      "companiesHQ": 180,
+      "marketSize2024": 58.2,
+      "marketSize2030": 74.1,
+      "cagr": 4.1,
+      "genericPenetration": "83%",
+      "biosimilarPenetration": "62%",
+      "patientAccessScore": 8.2,
+      "innovationIndex": 8.6,
+      "approvalPathways": [
+        "EMA Centralized",
+        "National MRP/DCP",
+        "AMNOG Early Benefit Assessment",
+        "Compassionate Use",
+        "Named Patient"
+      ],
+      "topTherapyAreas": [
+        "Oncology",
+        "Cardiovascular",
+        "Diabetes",
+        "Immunology",
+        "CNS"
+      ],
+      "recentApprovals": [
+        {
+          "drug": "dupilumab",
+          "brand": "Dupixent",
+          "company": "Sanofi",
+          "date": "26-Sep-2017",
+          "indication": "Atopic Dermatitis (Adult)",
+          "pathway": "EMA Centralized"
+        },
+        {
+          "drug": "pembrolizumab",
+          "brand": "Keytruda",
+          "company": "MSD",
+          "date": "17-Jul-2015",
+          "indication": "Melanoma",
+          "pathway": "EMA Centralized"
+        },
+        {
+          "drug": "tirzepatide",
+          "brand": "Mounjaro",
+          "company": "Eli Lilly",
+          "date": "24-Nov-2022",
+          "indication": "Type 2 Diabetes",
+          "pathway": "EMA Centralized"
+        },
+        {
+          "drug": "lecanemab",
+          "brand": "Leqembi",
+          "company": "Eisai/Biogen",
+          "date": "2025",
+          "indication": "Alzheimer's Disease",
+          "pathway": "EMA Centralized (pending)"
+        }
+      ],
+      "activeTrialsList": [
+        {
+          "nctId": "NCT02477397",
+          "title": "Dupilumab in COPD with Elevated Eosinophils",
+          "phase": "Phase II",
+          "sponsor": "Sanofi",
+          "status": "Completed",
+          "enrolled": 210
+        },
+        {
+          "nctId": "NCT04801576",
+          "title": "Povorcitinib in Atopic Dermatitis",
+          "phase": "Phase III",
+          "sponsor": "Incyte",
+          "status": "Recruiting",
+          "enrolled": 640
+        }
+      ],
+      "trialSites": [
+        {
+          "name": "Charité Universitätsmedizin",
+          "city": "Berlin",
+          "state": "Berlin",
+          "trials": 428
+        },
+        {
+          "name": "Heidelberg University Hospital",
+          "city": "Heidelberg",
+          "state": "Baden-Württemberg",
+          "trials": 312
+        },
+        {
+          "name": "LMU Klinikum",
+          "city": "Munich",
+          "state": "Bavaria",
+          "trials": 289
+        },
+        {
+          "name": "University Hospital Frankfurt",
+          "city": "Frankfurt",
+          "state": "Hesse",
+          "trials": 241
+        }
+      ],
+      "topCompanies": [
+        {
+          "name": "Bayer AG",
+          "ticker": "BAYN",
+          "revenue": 47.6,
+          "hq": "Leverkusen",
+          "employees": 100000,
+          "pipeline": 66
+        },
+        {
+          "name": "Boehringer Ingelheim",
+          "ticker": "Private",
+          "revenue": 23.7,
+          "hq": "Ingelheim",
+          "employees": 53500,
+          "pipeline": 52
+        },
+        {
+          "name": "Merck KGaA",
+          "ticker": "MRK.DE",
+          "revenue": 22.1,
+          "hq": "Darmstadt",
+          "employees": 64500,
+          "pipeline": 48
+        }
+      ],
+      "topDiseases": [
+        {
+          "name": "Cardiovascular",
+          "patients": 18200,
+          "marketSize": 14.2,
+          "growth": "+3.8%"
+        },
+        {
+          "name": "Diabetes",
+          "patients": 9100,
+          "marketSize": 9.8,
+          "growth": "+5.2%"
+        },
+        {
+          "name": "Oncology",
+          "patients": 5200,
+          "marketSize": 12.1,
+          "growth": "+9.4%"
+        },
+        {
+          "name": "Atopic Dermatitis",
+          "patients": 3800,
+          "marketSize": 2.1,
+          "growth": "+12.8%"
+        },
+        {
+          "name": "Asthma",
+          "patients": 6200,
+          "marketSize": 3.4,
+          "growth": "+6.1%"
+        }
+      ],
+      "recentDeals": [
+        {
+          "type": "M&A",
+          "parties": "Bayer → Vividion Therapeutics",
+          "value": 1500,
+          "date": "Jan-2026",
+          "drug": "Proteomics platform"
+        },
+        {
+          "type": "License",
+          "parties": "Merck KGaA ← Molecular Templates",
+          "value": 780,
+          "date": "Mar-2026",
+          "drug": "ETB program"
+        }
+      ],
+      "pricingPolicy": "AMNOG: mandatory early benefit assessment for new drugs; GKV negotiated price after 12 months; free pricing first year",
+      "reimbursementSystem": "Statutory Health Insurance (GKV) covers 90% population; Private Health Insurance (PKV) ~10%",
+      "patentExtension": "SPC up to 5yr extension; Paediatric Extension 6 months; EU 10-yr data exclusivity for biologics",
+      "regulatoryTimeline": "EMA standard: 210 days; EMA accelerated: 150 days; AMNOG assessment: 3 months post-launch",
+      "keyRegulations": [
+        "AMNOG (2011)",
+        "EU Pharma Legislation 2024",
+        "HTA Regulation EU 2022/2282",
+        "GKV-Finanzstabilisierungsgesetz"
+      ],
+      "marketAccess": "High — strong GKV coverage; AMNOG creates pricing pressure post-12 months; high biosimilar uptake",
+      "manufacturingSites": 412,
+      "exportValue": 68.4,
+      "importValue": 42.1,
+      "topExportDrugs": [
+        "Aspirin",
+        "Glucobay",
+        "Xarelto",
+        "Eylea",
+        "Kovaltry"
+      ],
+      "newsItems": [
+        {
+          "date": "20-Apr-2026",
+          "headline": "Germany AMNOG: Dupilumab COPD Receives Major Additional Benefit",
+          "category": "Policy",
+          "priority": "High"
+        },
+        {
+          "date": "05-Apr-2026",
+          "headline": "Bayer Files Acoramidis NDA with BfArM for ATTR-CM",
+          "category": "Regulatory",
+          "priority": "Medium"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Japan",
+      "iso": "JP",
+      "flag": "🇯🇵",
+      "region": "Asia Pacific",
+      "subRegion": "Eastern Asia",
+      "regulator": "PMDA",
+      "regulatorFull": "Pharmaceuticals and Medical Devices Agency",
+      "regulatorUrl": "https://www.pmda.go.jp",
+      "currency": "JPY",
+      "gdp": 4213,
+      "healthcareSpend": 0.34,
+      "healthcareSpendPct": 11.1,
+      "population": 124.6,
+      "approvedDrugs": 5200,
+      "activeTrials": 6800,
+      "companiesHQ": 240,
+      "marketSize2024": 78.4,
+      "marketSize2030": 82.1,
+      "cagr": 0.8,
+      "genericPenetration": "81%",
+      "biosimilarPenetration": "28%",
+      "patientAccessScore": 7.8,
+      "innovationIndex": 7.9,
+      "approvalPathways": [
+        "PMDA Standard",
+        "SAKIGAKE (Breakthrough)",
+        "Conditional Early Approval",
+        "Priority Review",
+        "Orphan Drug"
+      ],
+      "topTherapyAreas": [
+        "Oncology",
+        "CNS/Psychiatry",
+        "Cardiovascular",
+        "Gastroenterology",
+        "Immunology"
+      ],
+      "recentApprovals": [
+        {
+          "drug": "dupilumab",
+          "brand": "Dupixent",
+          "company": "Sanofi KK",
+          "date": "19-Jan-2018",
+          "indication": "Atopic Dermatitis",
+          "pathway": "PMDA Standard"
+        },
+        {
+          "drug": "pembrolizumab",
+          "brand": "Keytruda",
+          "company": "MSD KK",
+          "date": "02-Feb-2017",
+          "indication": "Unresectable Melanoma",
+          "pathway": "PMDA Priority"
+        },
+        {
+          "drug": "semaglutide",
+          "brand": "Ozempic",
+          "company": "Novo Nordisk Pharma",
+          "date": "24-Jun-2021",
+          "indication": "Type 2 Diabetes",
+          "pathway": "PMDA Standard"
+        },
+        {
+          "drug": "tezepelumab",
+          "brand": "Tezspire",
+          "company": "AstraZeneca KK",
+          "date": "26-Sep-2023",
+          "indication": "Severe Asthma",
+          "pathway": "PMDA Priority"
+        }
+      ],
+      "activeTrialsList": [
+        {
+          "nctId": "NCT04801576",
+          "title": "Povorcitinib Phase III in Atopic Dermatitis (Japan cohort)",
+          "phase": "Phase III",
+          "sponsor": "Incyte/Eli Lilly Japan",
+          "status": "Recruiting",
+          "enrolled": 120
+        },
+        {
+          "nctId": "NCT04427722",
+          "title": "Orismilast Topical in Atopic Dermatitis",
+          "phase": "Phase III",
+          "sponsor": "Arcutis",
+          "status": "Recruiting",
+          "enrolled": 80
+        }
+      ],
+      "trialSites": [
+        {
+          "name": "National Cancer Center Hospital",
+          "city": "Tokyo",
+          "state": "Tokyo",
+          "trials": 312
+        },
+        {
+          "name": "Keio University Hospital",
+          "city": "Tokyo",
+          "state": "Tokyo",
+          "trials": 248
+        },
+        {
+          "name": "Kyoto University Hospital",
+          "city": "Kyoto",
+          "state": "Kyoto",
+          "trials": 212
+        },
+        {
+          "name": "Osaka University Hospital",
+          "city": "Osaka",
+          "state": "Osaka",
+          "trials": 198
+        }
+      ],
+      "topCompanies": [
+        {
+          "name": "Takeda Pharmaceutical",
+          "ticker": "TAK",
+          "revenue": 29.8,
+          "hq": "Tokyo",
+          "employees": 50000,
+          "pipeline": 62
+        },
+        {
+          "name": "Astellas Pharma",
+          "ticker": "ALPM",
+          "revenue": 14.8,
+          "hq": "Tokyo",
+          "employees": 14500,
+          "pipeline": 38
+        },
+        {
+          "name": "Eisai Co Ltd",
+          "ticker": "4523.T",
+          "revenue": 7.6,
+          "hq": "Tokyo",
+          "employees": 11500,
+          "pipeline": 28
+        },
+        {
+          "name": "Daiichi Sankyo",
+          "ticker": "4568.T",
+          "revenue": 12.4,
+          "hq": "Tokyo",
+          "employees": 17000,
+          "pipeline": 44
+        }
+      ],
+      "topDiseases": [
+        {
+          "name": "Hypertension",
+          "patients": 43000,
+          "marketSize": 8.4,
+          "growth": "+1.2%"
+        },
+        {
+          "name": "Diabetes",
+          "patients": 11000,
+          "marketSize": 11.2,
+          "growth": "+2.8%"
+        },
+        {
+          "name": "Oncology",
+          "patients": 4800,
+          "marketSize": 14.8,
+          "growth": "+7.2%"
+        },
+        {
+          "name": "Atopic Dermatitis",
+          "patients": 3200,
+          "marketSize": 2.8,
+          "growth": "+11.4%"
+        },
+        {
+          "name": "Dementia/Alzheimer's",
+          "patients": 6200,
+          "marketSize": 3.1,
+          "growth": "+15.8%"
+        }
+      ],
+      "recentDeals": [
+        {
+          "type": "Co-Dev",
+          "parties": "AstraZeneca + Daiichi Sankyo",
+          "value": 6000,
+          "date": "Feb-2026",
+          "drug": "ADC portfolio (global)"
+        },
+        {
+          "type": "License",
+          "parties": "Takeda → Nimbus Therapeutics",
+          "value": 4000,
+          "date": "Dec-2025",
+          "drug": "NDI-034858 (TYK2)"
+        }
+      ],
+      "pricingPolicy": "NHI price listing; biannual price revisions (Apr/Oct); drug price cuts average 5-7% per revision; Innovation premium for SAKIGAKE",
+      "reimbursementSystem": "National Health Insurance (NHI) — universal coverage; employment-based, community-based, and elderly systems",
+      "patentExtension": "Patent Term Extension up to 5 years; Re-examination period 8-10 years (new chemical entity)",
+      "regulatoryTimeline": "Standard: 12 months; Priority: 9 months; SAKIGAKE Breakthrough: 6 months with rolling review",
+      "keyRegulations": [
+        "Pharmaceutical and Medical Device Act (PMD Act)",
+        "SAKIGAKE Designation System",
+        "NHI Pricing System",
+        "GP Promotion Policy"
+      ],
+      "marketAccess": "Moderate — NHI covers all; biannual price cuts challenging; drug lag reducing with SAKIGAKE",
+      "manufacturingSites": 328,
+      "exportValue": 9.2,
+      "importValue": 32.8,
+      "topExportDrugs": [
+        "Velcade",
+        "Entyvio",
+        "Xtandi",
+        "Enhertu",
+        "Alunbrig"
+      ],
+      "newsItems": [
+        {
+          "date": "15-Apr-2026",
+          "headline": "PMDA Approves Lecanemab Label Expansion to MCI in Japan",
+          "category": "Approval",
+          "priority": "High"
+        },
+        {
+          "date": "01-Apr-2026",
+          "headline": "Japan NHI Price Revision: Average -5.1% Drug Price Cut April 2026",
+          "category": "Policy",
+          "priority": "High"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "China",
+      "iso": "CN",
+      "flag": "🇨🇳",
+      "region": "Asia Pacific",
+      "subRegion": "Eastern Asia",
+      "regulator": "NMPA",
+      "regulatorFull": "National Medical Products Administration",
+      "regulatorUrl": "https://www.nmpa.gov.cn",
+      "currency": "CNY",
+      "gdp": 17794,
+      "healthcareSpend": 1.02,
+      "healthcareSpendPct": 5.7,
+      "population": 1409.7,
+      "approvedDrugs": 3800,
+      "activeTrials": 12400,
+      "companiesHQ": 620,
+      "marketSize2024": 152.6,
+      "marketSize2030": 218.4,
+      "cagr": 6.2,
+      "genericPenetration": "78%",
+      "biosimilarPenetration": "41%",
+      "patientAccessScore": 6.2,
+      "innovationIndex": 7.1,
+      "approvalPathways": [
+        "NMPA Standard",
+        "Priority Review",
+        "Breakthrough Therapy Designation",
+        "Conditional Approval",
+        "Special Review (VBP)"
+      ],
+      "topTherapyAreas": [
+        "Oncology",
+        "Cardiology",
+        "Infectious Disease",
+        "Respiratory",
+        "Neurology"
+      ],
+      "recentApprovals": [
+        {
+          "drug": "dupilumab",
+          "brand": "Dupixent",
+          "company": "Sanofi China",
+          "date": "18-Jun-2020",
+          "indication": "Atopic Dermatitis",
+          "pathway": "NMPA Priority"
+        },
+        {
+          "drug": "pembrolizumab",
+          "brand": "Keytruda",
+          "company": "MSD China",
+          "date": "19-Jul-2018",
+          "indication": "Unresectable Melanoma",
+          "pathway": "NMPA Priority"
+        },
+        {
+          "drug": "sintilimab",
+          "brand": "Tyvyt",
+          "company": "Innovent Biologics",
+          "date": "27-Dec-2018",
+          "indication": "Classical Hodgkin Lymphoma",
+          "pathway": "NMPA Priority"
+        },
+        {
+          "drug": "tislelizumab",
+          "brand": "Brukinsa",
+          "company": "BeiGene",
+          "date": "03-Jan-2022",
+          "indication": "PD-L1+ NSCLC",
+          "pathway": "NMPA Conditional"
+        }
+      ],
+      "activeTrialsList": [
+        {
+          "nctId": "NCT05001685",
+          "title": "CM310 Phase II in Atopic Dermatitis (China)",
+          "phase": "Phase II",
+          "sponsor": "Keymed Biosciences",
+          "status": "Recruiting",
+          "enrolled": 180
+        },
+        {
+          "nctId": "NCT04146363",
+          "title": "LY3300054 (LY-CoV555) COVID study",
+          "phase": "Phase III",
+          "sponsor": "BeiGene",
+          "status": "Completed",
+          "enrolled": 1200
+        }
+      ],
+      "trialSites": [
+        {
+          "name": "Peking Union Medical College Hospital",
+          "city": "Beijing",
+          "state": "Beijing",
+          "trials": 542
+        },
+        {
+          "name": "Zhongshan Hospital Fudan University",
+          "city": "Shanghai",
+          "state": "Shanghai",
+          "trials": 481
+        },
+        {
+          "name": "West China Hospital",
+          "city": "Chengdu",
+          "state": "Sichuan",
+          "trials": 418
+        },
+        {
+          "name": "Sun Yat-sen University Cancer Center",
+          "city": "Guangzhou",
+          "state": "Guangdong",
+          "trials": 364
+        }
+      ],
+      "topCompanies": [
+        {
+          "name": "Jiangsu Hengrui Medicine",
+          "ticker": "600276.SS",
+          "revenue": 4.8,
+          "hq": "Lianyungang",
+          "employees": 28000,
+          "pipeline": 84
+        },
+        {
+          "name": "BeiGene",
+          "ticker": "BGNE",
+          "revenue": 3.2,
+          "hq": "Beijing",
+          "employees": 12000,
+          "pipeline": 48
+        },
+        {
+          "name": "Innovent Biologics",
+          "ticker": "1801.HK",
+          "revenue": 1.4,
+          "hq": "Suzhou",
+          "employees": 4800,
+          "pipeline": 36
+        },
+        {
+          "name": "Zymeworks (China ops)",
+          "ticker": "ZYME",
+          "revenue": 0.8,
+          "hq": "Shanghai",
+          "employees": 2100,
+          "pipeline": 18
+        }
+      ],
+      "topDiseases": [
+        {
+          "name": "Hypertension",
+          "patients": 244000,
+          "marketSize": 18.4,
+          "growth": "+4.2%"
+        },
+        {
+          "name": "Diabetes",
+          "patients": 141000,
+          "marketSize": 22.8,
+          "growth": "+7.1%"
+        },
+        {
+          "name": "Oncology",
+          "patients": 18400,
+          "marketSize": 32.4,
+          "growth": "+11.8%"
+        },
+        {
+          "name": "Hepatitis B",
+          "patients": 86000,
+          "marketSize": 4.2,
+          "growth": "+2.1%"
+        },
+        {
+          "name": "COPD",
+          "patients": 100000,
+          "marketSize": 6.8,
+          "growth": "+5.4%"
+        }
+      ],
+      "recentDeals": [
+        {
+          "type": "License",
+          "parties": "AstraZeneca ← Keymed Biosciences",
+          "value": 1850,
+          "date": "Apr-2026",
+          "drug": "CM310 (ex-China)"
+        },
+        {
+          "type": "Co-Dev",
+          "parties": "Roche + Hengrui",
+          "value": 1100,
+          "date": "Mar-2026",
+          "drug": "HRS-7535 (GLP-1)"
+        }
+      ],
+      "pricingPolicy": "NRDL (National Reimbursement Drug List) annual negotiation; VBP (Volume-Based Procurement) competitive bidding; price cuts 30-90%",
+      "reimbursementSystem": "Basic Medical Insurance (BMI) — UEBMI (urban employed) & URRBMI (urban/rural residents); national pooling since 2018",
+      "patentExtension": "Patent Term Compensation up to 5 years (since 2021 patent law amendment); data protection 6-12 years",
+      "regulatoryTimeline": "Standard: 12-24 months; Priority Review: 130 working days; Breakthrough: accelerated rolling",
+      "keyRegulations": [
+        "Drug Administration Law (2019)",
+        "ICH Guidelines adopted (2017)",
+        "Priority Review Policy",
+        "VBP Centralized Procurement",
+        "NRDL Annual Negotiation"
+      ],
+      "marketAccess": "Moderate — large patient population; aggressive price negotiation via NRDL/VBP; growing innovative drug access",
+      "manufacturingSites": 1284,
+      "exportValue": 22.4,
+      "importValue": 48.6,
+      "topExportDrugs": [
+        "APIs",
+        "Generics",
+        "Biosimilars",
+        "Sintilimab",
+        "Tislelizumab"
+      ],
+      "newsItems": [
+        {
+          "date": "10-Apr-2026",
+          "headline": "NMPA Grants Priority Review for BeiGene BTK Inhibitor Zanubrutinib",
+          "category": "Designation",
+          "priority": "Medium"
+        },
+        {
+          "date": "01-Apr-2026",
+          "headline": "China VBP Round 11: 42 Drugs Selected, Average Price Cut 68%",
+          "category": "Policy",
+          "priority": "High"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "India",
+      "iso": "IN",
+      "flag": "🇮🇳",
+      "region": "Asia Pacific",
+      "subRegion": "Southern Asia",
+      "regulator": "CDSCO",
+      "regulatorFull": "Central Drugs Standard Control Organisation",
+      "regulatorUrl": "https://cdsco.gov.in",
+      "currency": "INR",
+      "gdp": 3730,
+      "healthcareSpend": 0.07,
+      "healthcareSpendPct": 3.2,
+      "population": 1428.6,
+      "approvedDrugs": 2200,
+      "activeTrials": 3800,
+      "companiesHQ": 480,
+      "marketSize2024": 28.4,
+      "marketSize2030": 48.2,
+      "cagr": 9.2,
+      "genericPenetration": "96%",
+      "biosimilarPenetration": "24%",
+      "patientAccessScore": 5.4,
+      "innovationIndex": 5.8,
+      "approvalPathways": [
+        "CDSCO Standard",
+        "Fast Track Approval",
+        "Accelerated Approval",
+        "Restricted New Drug Approval",
+        "Waiver (global approval)"
+      ],
+      "topTherapyAreas": [
+        "Infectious Disease",
+        "Cardiovascular",
+        "Diabetes",
+        "Oncology",
+        "Respiratory"
+      ],
+      "recentApprovals": [
+        {
+          "drug": "dupilumab",
+          "brand": "Dupixent",
+          "company": "Sanofi India",
+          "date": "2020",
+          "indication": "Atopic Dermatitis (Adult)",
+          "pathway": "CDSCO Standard"
+        },
+        {
+          "drug": "pembrolizumab",
+          "brand": "Keytruda",
+          "company": "MSD India",
+          "date": "2018",
+          "indication": "Unresectable Melanoma",
+          "pathway": "CDSCO Standard"
+        },
+        {
+          "drug": "semaglutide",
+          "brand": "Ozempic",
+          "company": "Novo Nordisk India",
+          "date": "2023",
+          "indication": "Type 2 Diabetes",
+          "pathway": "CDSCO Standard"
+        },
+        {
+          "drug": "trastuzumab biosimilar",
+          "brand": "Hertraz",
+          "company": "Mylan/Biocon",
+          "date": "2014",
+          "indication": "HER2+ Breast Cancer",
+          "pathway": "CDSCO Biosimilar"
+        }
+      ],
+      "activeTrialsList": [
+        {
+          "nctId": "NCT04146363",
+          "title": "Lebrikizumab in Atopic Dermatitis (India cohort)",
+          "phase": "Phase III",
+          "sponsor": "Eli Lilly India",
+          "status": "Completed",
+          "enrolled": 240
+        },
+        {
+          "nctId": "NCT04939949",
+          "title": "BCD-085 (IL-17 inh) in Ankylosing Spondylitis",
+          "phase": "Phase III",
+          "sponsor": "Biocad India",
+          "status": "Recruiting",
+          "enrolled": 180
+        }
+      ],
+      "trialSites": [
+        {
+          "name": "AIIMS New Delhi",
+          "city": "New Delhi",
+          "state": "Delhi",
+          "trials": 312
+        },
+        {
+          "name": "Tata Memorial Centre",
+          "city": "Mumbai",
+          "state": "Maharashtra",
+          "trials": 248
+        },
+        {
+          "name": "PGIMER Chandigarh",
+          "city": "Chandigarh",
+          "state": "Punjab",
+          "trials": 184
+        },
+        {
+          "name": "Christian Medical College",
+          "city": "Vellore",
+          "state": "Tamil Nadu",
+          "trials": 162
+        }
+      ],
+      "topCompanies": [
+        {
+          "name": "Sun Pharmaceutical",
+          "ticker": "SUNPHARMA",
+          "revenue": 5.2,
+          "hq": "Mumbai",
+          "employees": 40000,
+          "pipeline": 38
+        },
+        {
+          "name": "Dr. Reddy's Laboratories",
+          "ticker": "RDY",
+          "revenue": 3.4,
+          "hq": "Hyderabad",
+          "employees": 24000,
+          "pipeline": 28
+        },
+        {
+          "name": "Cipla Limited",
+          "ticker": "CIPLA",
+          "revenue": 2.8,
+          "hq": "Mumbai",
+          "employees": 25000,
+          "pipeline": 22
+        },
+        {
+          "name": "Biocon Limited",
+          "ticker": "BIOCON",
+          "revenue": 1.6,
+          "hq": "Bangalore",
+          "employees": 11000,
+          "pipeline": 32
+        }
+      ],
+      "topDiseases": [
+        {
+          "name": "Tuberculosis",
+          "patients": 2800,
+          "marketSize": 0.8,
+          "growth": "+2.1%"
+        },
+        {
+          "name": "Diabetes",
+          "patients": 101000,
+          "marketSize": 5.8,
+          "growth": "+8.4%"
+        },
+        {
+          "name": "Cardiovascular",
+          "patients": 54000,
+          "marketSize": 4.2,
+          "growth": "+6.2%"
+        },
+        {
+          "name": "Malaria",
+          "patients": 8200,
+          "marketSize": 0.4,
+          "growth": "-1.2%"
+        },
+        {
+          "name": "Oncology",
+          "patients": 4400,
+          "marketSize": 4.8,
+          "growth": "+12.1%"
+        }
+      ],
+      "recentDeals": [
+        {
+          "type": "License",
+          "parties": "Cipla ← Enochian Biosciences",
+          "value": 180,
+          "date": "Feb-2026",
+          "drug": "ENOB-HV-01"
+        },
+        {
+          "type": "M&A",
+          "parties": "Sun Pharma → Concert Pharmaceuticals India ops",
+          "value": 320,
+          "date": "Jan-2026",
+          "drug": "Deuruxolitinib"
+        }
+      ],
+      "pricingPolicy": "DPCO (Drug Price Control Order): essential medicines price-controlled; non-essential market-based; Jan Aushadhi generic scheme",
+      "reimbursementSystem": "Ayushman Bharat (AB-PMJAY): government scheme for BPL families; CGHS for government employees; largely OOP (60%+)",
+      "patentExtension": "No SPC; Section 3(d) prevents evergreening; compulsory licensing provisions; 5-yr data protection",
+      "regulatoryTimeline": "Standard: 12-18 months; accelerated: 6 months for orphan/rare disease; waiver for globally approved drugs",
+      "keyRegulations": [
+        "Drugs and Cosmetics Act",
+        "DPCO 2013",
+        "New Drugs and Clinical Trials Rules 2019",
+        "Section 3(d) Patents Act",
+        "PLI Scheme for Pharma"
+      ],
+      "marketAccess": "Moderate — large generic market; price controls; growing branded generics; limited biologic reimbursement",
+      "manufacturingSites": 2184,
+      "exportValue": 26.8,
+      "importValue": 8.4,
+      "topExportDrugs": [
+        "Generic formulations",
+        "APIs",
+        "Biosimilars",
+        "Vaccines",
+        "Paracetamol"
+      ],
+      "newsItems": [
+        {
+          "date": "22-Apr-2026",
+          "headline": "CDSCO Approves Biocon Biosimilar Ustekinumab (Canbi) for Plaque Psoriasis",
+          "category": "Approval",
+          "priority": "Medium"
+        },
+        {
+          "date": "08-Apr-2026",
+          "headline": "India PLI Scheme Phase II: ₹15,000 Cr for Advanced Pharma Manufacturing",
+          "category": "Policy",
+          "priority": "High"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "United Kingdom",
+      "iso": "GB",
+      "flag": "🇬🇧",
+      "region": "Europe",
+      "subRegion": "Northern Europe",
+      "regulator": "MHRA",
+      "regulatorFull": "Medicines and Healthcare products Regulatory Agency",
+      "regulatorUrl": "https://www.gov.uk/mhra",
+      "currency": "GBP",
+      "gdp": 3089,
+      "healthcareSpend": 0.26,
+      "healthcareSpendPct": 12,
+      "population": 67.7,
+      "approvedDrugs": 3900,
+      "activeTrials": 7200,
+      "companiesHQ": 145,
+      "marketSize2024": 38.4,
+      "marketSize2030": 49.8,
+      "cagr": 4.4,
+      "genericPenetration": "87%",
+      "biosimilarPenetration": "58%",
+      "patientAccessScore": 7.6,
+      "innovationIndex": 8.8,
+      "approvalPathways": [
+        "MHRA National",
+        "MHRA Rolling Review",
+        "European Reference",
+        "ILAP (Innovative Licensing)",
+        "Conditional Approval",
+        "Project Orbis"
+      ],
+      "topTherapyAreas": [
+        "Oncology",
+        "Immunology",
+        "Cardiovascular",
+        "CNS",
+        "Rare Disease"
+      ],
+      "recentApprovals": [
+        {
+          "drug": "dupilumab",
+          "brand": "Dupixent",
+          "company": "Sanofi UK",
+          "date": "26-Sep-2017",
+          "indication": "Atopic Dermatitis",
+          "pathway": "EMA/MHRA"
+        },
+        {
+          "drug": "pembrolizumab",
+          "brand": "Keytruda",
+          "company": "MSD UK",
+          "date": "13-Jul-2015",
+          "indication": "Melanoma",
+          "pathway": "EMA/MHRA"
+        },
+        {
+          "drug": "lecanemab",
+          "brand": "Leqembi",
+          "company": "Eisai UK",
+          "date": "2025",
+          "indication": "Early Alzheimer's",
+          "pathway": "MHRA ILAP"
+        }
+      ],
+      "activeTrialsList": [
+        {
+          "nctId": "NCT05946044",
+          "title": "Tezepelumab in Severe Asthma (UK sites)",
+          "phase": "Phase III",
+          "sponsor": "AstraZeneca",
+          "status": "Recruiting",
+          "enrolled": 140
+        },
+        {
+          "nctId": "NCT04365387",
+          "title": "Nemolizumab Phase III UK Cohort",
+          "phase": "Phase III",
+          "sponsor": "Galderma",
+          "status": "Completed",
+          "enrolled": 220
+        }
+      ],
+      "trialSites": [
+        {
+          "name": "The Christie NHS Foundation Trust",
+          "city": "Manchester",
+          "state": "England",
+          "trials": 328
+        },
+        {
+          "name": "Guy's and St Thomas' NHS",
+          "city": "London",
+          "state": "England",
+          "trials": 298
+        },
+        {
+          "name": "Cambridge University Hospitals",
+          "city": "Cambridge",
+          "state": "England",
+          "trials": 241
+        },
+        {
+          "name": "Edinburgh Royal Infirmary",
+          "city": "Edinburgh",
+          "state": "Scotland",
+          "trials": 184
+        }
+      ],
+      "topCompanies": [
+        {
+          "name": "AstraZeneca",
+          "ticker": "AZN",
+          "revenue": 54.1,
+          "hq": "Cambridge",
+          "employees": 89900,
+          "pipeline": 188
+        },
+        {
+          "name": "GSK plc",
+          "ticker": "GSK",
+          "revenue": 38.7,
+          "hq": "Brentford",
+          "employees": 70000,
+          "pipeline": 74
+        }
+      ],
+      "topDiseases": [
+        {
+          "name": "Cardiovascular",
+          "patients": 14200,
+          "marketSize": 7.8,
+          "growth": "+3.2%"
+        },
+        {
+          "name": "Oncology",
+          "patients": 3800,
+          "marketSize": 8.4,
+          "growth": "+8.8%"
+        },
+        {
+          "name": "Diabetes",
+          "patients": 5800,
+          "marketSize": 4.8,
+          "growth": "+4.2%"
+        },
+        {
+          "name": "Atopic Dermatitis",
+          "patients": 3200,
+          "marketSize": 1.4,
+          "growth": "+11.2%"
+        },
+        {
+          "name": "Asthma",
+          "patients": 5600,
+          "marketSize": 2.8,
+          "growth": "+5.8%"
+        }
+      ],
+      "recentDeals": [
+        {
+          "type": "Co-Dev",
+          "parties": "AstraZeneca + Daiichi Sankyo",
+          "value": 6000,
+          "date": "Feb-2026",
+          "drug": "ADC portfolio (global)"
+        },
+        {
+          "type": "M&A",
+          "parties": "GSK → IDRx Inc",
+          "value": 1150,
+          "date": "Mar-2026",
+          "drug": "IDRX-42"
+        }
+      ],
+      "pricingPolicy": "NICE HTA mandatory for NHS reimbursement; VPAS voluntary scheme for branded meds; Innovative Medicines Fund for cancer",
+      "reimbursementSystem": "NHS: universal, free at point of use; prescription charges ~£9.90/item (England); Scotland/Wales free",
+      "patentExtension": "SPC up to 5 years; Paediatric Extension 6 months; UK post-Brexit own SPC regime from 2025",
+      "regulatoryTimeline": "MHRA: 150-day standard; Rolling Review accelerated; ILAP: innovative timeline options",
+      "keyRegulations": [
+        "Medicines Act 1968",
+        "ILAP Framework (2021)",
+        "NHS Long Term Plan",
+        "VPAS 2024",
+        "Life Sciences Vision 2021"
+      ],
+      "marketAccess": "High — NHS strong central payer; NICE often restrictive on price; ILAP improving access for innovative drugs",
+      "manufacturingSites": 284,
+      "exportValue": 42.1,
+      "importValue": 28.6,
+      "topExportDrugs": [
+        "Seretide",
+        "Epivir",
+        "Tagrisso",
+        "Fasenra",
+        "Imfinzi"
+      ],
+      "newsItems": [
+        {
+          "date": "18-Apr-2026",
+          "headline": "NICE Recommends Dupilumab for COPD via Managed Access Agreement",
+          "category": "Approval",
+          "priority": "High"
+        },
+        {
+          "date": "02-Apr-2026",
+          "headline": "MHRA Grants ILAP Designation to Novel Oral GLP-1 for Obesity",
+          "category": "Designation",
+          "priority": "Medium"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Brazil",
+      "iso": "BR",
+      "flag": "🇧🇷",
+      "region": "Latin America",
+      "subRegion": "South America",
+      "regulator": "ANVISA",
+      "regulatorFull": "National Health Surveillance Agency",
+      "regulatorUrl": "https://www.gov.br/anvisa",
+      "currency": "BRL",
+      "gdp": 2173,
+      "healthcareSpend": 0.12,
+      "healthcareSpendPct": 9.9,
+      "population": 215.3,
+      "approvedDrugs": 1800,
+      "activeTrials": 2200,
+      "companiesHQ": 82,
+      "marketSize2024": 32.8,
+      "marketSize2030": 48.4,
+      "cagr": 6.8,
+      "genericPenetration": "88%",
+      "biosimilarPenetration": "18%",
+      "patientAccessScore": 5.8,
+      "innovationIndex": 5.2,
+      "approvalPathways": [
+        "ANVISA Standard",
+        "Priority Review (PPP)",
+        "Accelerated Review",
+        "Specific Regulatory Framework",
+        "Expanded Access"
+      ],
+      "topTherapyAreas": [
+        "Infectious Disease",
+        "Oncology",
+        "Cardiovascular",
+        "Diabetes",
+        "Immunology"
+      ],
+      "recentApprovals": [
+        {
+          "drug": "dupilumab",
+          "brand": "Dupixent",
+          "company": "Sanofi-Aventis Farmacêutica",
+          "date": "2020",
+          "indication": "Atopic Dermatitis",
+          "pathway": "ANVISA PPP"
+        },
+        {
+          "drug": "pembrolizumab",
+          "brand": "Keytruda",
+          "company": "MSD Brasil",
+          "date": "2018",
+          "indication": "Melanoma",
+          "pathway": "ANVISA PPP"
+        },
+        {
+          "drug": "semaglutide",
+          "brand": "Ozempic",
+          "company": "Novo Nordisk Brasil",
+          "date": "2021",
+          "indication": "Type 2 Diabetes",
+          "pathway": "ANVISA Standard"
+        }
+      ],
+      "activeTrialsList": [
+        {
+          "nctId": "NCT04146363",
+          "title": "Lebrikizumab Phase III Brazil cohort",
+          "phase": "Phase III",
+          "sponsor": "Eli Lilly Brasil",
+          "status": "Completed",
+          "enrolled": 180
+        }
+      ],
+      "trialSites": [
+        {
+          "name": "Hospital das Clínicas FMUSP",
+          "city": "São Paulo",
+          "state": "SP",
+          "trials": 218
+        },
+        {
+          "name": "INCA (Cancer Institute)",
+          "city": "Rio de Janeiro",
+          "state": "RJ",
+          "trials": 184
+        },
+        {
+          "name": "Hospital de Clínicas UFPR",
+          "city": "Curitiba",
+          "state": "PR",
+          "trials": 142
+        }
+      ],
+      "topCompanies": [
+        {
+          "name": "Hypera Pharma",
+          "ticker": "HYPE3.SA",
+          "revenue": 2.4,
+          "hq": "São Paulo",
+          "employees": 7800,
+          "pipeline": 12
+        },
+        {
+          "name": "EMS S.A.",
+          "ticker": "Private",
+          "revenue": 1.8,
+          "hq": "Hortolândia",
+          "employees": 6200,
+          "pipeline": 8
+        },
+        {
+          "name": "Eurofarma",
+          "ticker": "Private",
+          "revenue": 1.4,
+          "hq": "São Paulo",
+          "employees": 5800,
+          "pipeline": 14
+        }
+      ],
+      "topDiseases": [
+        {
+          "name": "Cardiovascular",
+          "patients": 38000,
+          "marketSize": 6.8,
+          "growth": "+4.8%"
+        },
+        {
+          "name": "Diabetes",
+          "patients": 22000,
+          "marketSize": 7.2,
+          "growth": "+7.8%"
+        },
+        {
+          "name": "Hypertension",
+          "patients": 44000,
+          "marketSize": 3.8,
+          "growth": "+3.4%"
+        },
+        {
+          "name": "Oncology",
+          "patients": 4800,
+          "marketSize": 6.4,
+          "growth": "+10.2%"
+        },
+        {
+          "name": "Tropical Diseases",
+          "patients": 12000,
+          "marketSize": 1.2,
+          "growth": "+1.8%"
+        }
+      ],
+      "recentDeals": [
+        {
+          "type": "License",
+          "parties": "Eurofarma ← AstraZeneca",
+          "value": 120,
+          "date": "Jan-2026",
+          "drug": "Brilinta (Brazil)"
+        }
+      ],
+      "pricingPolicy": "CMED price control; ICMS tax impact (8-12%); Farmácia Popular generic subsidy; SUS public procurement negotiations",
+      "reimbursementSystem": "SUS (Sistema Único de Saúde): universal public; Supplemental health insurance ~25% population; high OOP in private",
+      "patentExtension": "Pipeline patent protection; compulsory license precedents (ARVs); data exclusivity 10 years new drugs",
+      "regulatoryTimeline": "Standard: 365-730 days; PPP Priority: 120 days; accelerated (orphan): 60 days",
+      "keyRegulations": [
+        "ANVISA Resolution RDC 204/2017",
+        "PPP Priority Review Policy",
+        "Lei 9.782/1999",
+        "Compulsory License Decree 6.108/2007"
+      ],
+      "marketAccess": "Moderate — large population; SUS limits branded drug access; private insurance growing; biosimilar uptake low",
+      "manufacturingSites": 364,
+      "exportValue": 2.8,
+      "importValue": 12.4,
+      "topExportDrugs": [
+        "Generics",
+        "APIs",
+        "OTC products"
+      ],
+      "newsItems": [
+        {
+          "date": "12-Apr-2026",
+          "headline": "ANVISA Approves Dupilumab for COPD Following FDA/EMA",
+          "category": "Approval",
+          "priority": "Medium"
+        },
+        {
+          "date": "05-Apr-2026",
+          "headline": "Brazil SUS to Include Lecanemab in 2027 Budget Planning",
+          "category": "Policy",
+          "priority": "Low"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Australia",
+      "iso": "AU",
+      "flag": "🇦🇺",
+      "region": "Oceania",
+      "subRegion": "Australia and New Zealand",
+      "regulator": "TGA",
+      "regulatorFull": "Therapeutic Goods Administration",
+      "regulatorUrl": "https://www.tga.gov.au",
+      "currency": "AUD",
+      "gdp": 1716,
+      "healthcareSpend": 0.12,
+      "healthcareSpendPct": 10.7,
+      "population": 26.5,
+      "approvedDrugs": 2400,
+      "activeTrials": 3100,
+      "companiesHQ": 48,
+      "marketSize2024": 14.8,
+      "marketSize2030": 19.4,
+      "cagr": 4.6,
+      "genericPenetration": "85%",
+      "biosimilarPenetration": "44%",
+      "patientAccessScore": 7.9,
+      "innovationIndex": 7.6,
+      "approvalPathways": [
+        "TGA Standard",
+        "TGA Priority Review",
+        "Provisional Approval",
+        "Project Orbis",
+        "Australian Specific",
+        "TGA Bioequivalence"
+      ],
+      "topTherapyAreas": [
+        "Oncology",
+        "Cardiovascular",
+        "Immunology",
+        "Rare Disease",
+        "Respiratory"
+      ],
+      "recentApprovals": [
+        {
+          "drug": "dupilumab",
+          "brand": "Dupixent",
+          "company": "Sanofi-Aventis Australia",
+          "date": "24-Jan-2018",
+          "indication": "Atopic Dermatitis",
+          "pathway": "TGA Standard"
+        },
+        {
+          "drug": "pembrolizumab",
+          "brand": "Keytruda",
+          "company": "MSD Australia",
+          "date": "29-Jul-2015",
+          "indication": "Melanoma",
+          "pathway": "TGA Priority"
+        },
+        {
+          "drug": "tezepelumab",
+          "brand": "Tezspire",
+          "company": "AstraZeneca Australia",
+          "date": "2022",
+          "indication": "Severe Asthma",
+          "pathway": "TGA Priority"
+        }
+      ],
+      "activeTrialsList": [
+        {
+          "nctId": "NCT05946044",
+          "title": "Tezepelumab Phase III (Australia sites)",
+          "phase": "Phase III",
+          "sponsor": "AstraZeneca",
+          "status": "Recruiting",
+          "enrolled": 90
+        },
+        {
+          "nctId": "NCT01295827",
+          "title": "KEYNOTE-001 Australian sites",
+          "phase": "Phase I",
+          "sponsor": "MSD",
+          "status": "Terminated",
+          "enrolled": 84
+        }
+      ],
+      "trialSites": [
+        {
+          "name": "Peter MacCallum Cancer Centre",
+          "city": "Melbourne",
+          "state": "VIC",
+          "trials": 281
+        },
+        {
+          "name": "Chris O'Brien Lifehouse",
+          "city": "Sydney",
+          "state": "NSW",
+          "trials": 224
+        },
+        {
+          "name": "Royal Brisbane Women's Hospital",
+          "city": "Brisbane",
+          "state": "QLD",
+          "trials": 184
+        },
+        {
+          "name": "University of Sydney",
+          "city": "Sydney",
+          "state": "NSW",
+          "trials": 162
+        }
+      ],
+      "topCompanies": [
+        {
+          "name": "CSL Limited",
+          "ticker": "CSL.AX",
+          "revenue": 13.3,
+          "hq": "Melbourne",
+          "employees": 32000,
+          "pipeline": 32
+        },
+        {
+          "name": "Sigma Healthcare",
+          "ticker": "SIG.AX",
+          "revenue": 3.2,
+          "hq": "Melbourne",
+          "employees": 2800,
+          "pipeline": 4
+        }
+      ],
+      "topDiseases": [
+        {
+          "name": "Cardiovascular",
+          "patients": 4800,
+          "marketSize": 3.2,
+          "growth": "+3.4%"
+        },
+        {
+          "name": "Oncology",
+          "patients": 1480,
+          "marketSize": 3.8,
+          "growth": "+9.2%"
+        },
+        {
+          "name": "Atopic Dermatitis",
+          "patients": 1200,
+          "marketSize": 0.6,
+          "growth": "+12.4%"
+        },
+        {
+          "name": "Diabetes",
+          "patients": 1800,
+          "marketSize": 2.4,
+          "growth": "+4.8%"
+        },
+        {
+          "name": "Asthma",
+          "patients": 2800,
+          "marketSize": 1.2,
+          "growth": "+5.4%"
+        }
+      ],
+      "recentDeals": [
+        {
+          "type": "Co-Dev",
+          "parties": "CSL + IMV Inc",
+          "value": 420,
+          "date": "Dec-2025",
+          "drug": "DPX-COVID-19 vaccine"
+        }
+      ],
+      "pricingPolicy": "PBS (Pharmaceutical Benefits Scheme) negotiated listing; PBAC cost-effectiveness assessment; Life Saving Drugs Program for rare disease",
+      "reimbursementSystem": "PBS: subsidized prescriptions for all residents; Medicare: universal; DVA for veterans; private health insurance supplemental",
+      "patentExtension": "Extensions of Term (SPC equivalent) up to 5 years; AUSFTA extensions for delay; paediatric studies no extension",
+      "regulatoryTimeline": "TGA standard: 255 days; Priority: 150 days; Provisional: rolling from Phase II; Project Orbis: concurrent",
+      "keyRegulations": [
+        "Therapeutic Goods Act 1989",
+        "PBS Act",
+        "PBAC Guidelines",
+        "TGA Provisional Approval 2018",
+        "Project Orbis AU participation"
+      ],
+      "marketAccess": "High — PBS strong reimbursement; PBAC can be restrictive; Project Orbis enabling earlier access for oncology",
+      "manufacturingSites": 84,
+      "exportValue": 8.4,
+      "importValue": 7.2,
+      "topExportDrugs": [
+        "CSL Behring products",
+        "Immunoglobulins",
+        "Coagulation factors",
+        "Influenza vaccines"
+      ],
+      "newsItems": [
+        {
+          "date": "10-Apr-2026",
+          "headline": "TGA Provisional Approval for Novel CAR-T Therapy in Relapsed DLBCL",
+          "category": "Approval",
+          "priority": "High"
+        },
+        {
+          "date": "01-Apr-2026",
+          "headline": "PBAC Recommends PBS Listing for Dupilumab in COPD at Agreed Price",
+          "category": "Policy",
+          "priority": "High"
+        }
+      ]
+    }
+  ],
+  "DISEASES": [
+    {
+      "id": 1,
+      "name": "Atopic Dermatitis",
+      "aliases": "Eczema, AD",
+      "icd10": "L20",
+      "meshId": "D003876",
+      "prevalence": "223M",
+      "incidence": "~15M/yr",
+      "therapyArea": "Dermatology",
+      "category": "Inflammatory",
+      "unmetNeed": "High",
+      "marketSize2024": 11.4,
+      "marketSize2030": 24.8,
+      "cagr": 13.8,
+      "keyDrugs": [
+        "dupilumab",
+        "tralokinumab",
+        "lebrikizumab"
+      ],
+      "keyTrials": 312,
+      "keyCompanies": [
+        "Sanofi",
+        "Abbvie",
+        "Eli Lilly"
+      ],
+      "description": "Atopic dermatitis is a chronic inflammatory skin disease characterized by intense pruritus and eczematous lesions, driven by Th2-mediated immune dysregulation and barrier dysfunction."
+    },
+    {
+      "id": 2,
+      "name": "Non-Small Cell Lung Cancer",
+      "aliases": "NSCLC",
+      "icd10": "C34",
+      "meshId": "D002289",
+      "prevalence": "3.2M",
+      "incidence": "2.1M/yr",
+      "therapyArea": "Oncology",
+      "category": "Oncology",
+      "unmetNeed": "Very High",
+      "marketSize2024": 28.6,
+      "marketSize2030": 52.1,
+      "cagr": 10.6,
+      "keyDrugs": [
+        "pembrolizumab",
+        "osimertinib",
+        "nivolumab"
+      ],
+      "keyTrials": 1847,
+      "keyCompanies": [
+        "Merck",
+        "AstraZeneca",
+        "BMS"
+      ],
+      "description": "NSCLC accounts for ~85% of all lung cancers. Advances in targeted therapy and immunotherapy have significantly improved outcomes, though resistance remains a major challenge."
+    },
+    {
+      "id": 3,
+      "name": "Type 2 Diabetes",
+      "aliases": "T2DM, DM2",
+      "icd10": "E11",
+      "meshId": "D003924",
+      "prevalence": "537M",
+      "incidence": "~14M/yr",
+      "therapyArea": "Endocrinology",
+      "category": "Metabolic",
+      "unmetNeed": "High",
+      "marketSize2024": 65.2,
+      "marketSize2030": 96.3,
+      "cagr": 6.8,
+      "keyDrugs": [
+        "semaglutide",
+        "tirzepatide",
+        "empagliflozin"
+      ],
+      "keyTrials": 4210,
+      "keyCompanies": [
+        "Novo Nordisk",
+        "Eli Lilly",
+        "AstraZeneca"
+      ],
+      "description": "Type 2 diabetes is a metabolic disorder characterized by hyperglycemia due to insulin resistance. GLP-1 receptor agonists have transformed the treatment landscape, with cardiovascular and renal benefits."
+    },
+    {
+      "id": 4,
+      "name": "Alzheimer's Disease",
+      "aliases": "AD, Dementia",
+      "icd10": "G30",
+      "meshId": "D000544",
+      "prevalence": "55M",
+      "incidence": "~10M/yr",
+      "therapyArea": "Neurology",
+      "category": "Neurological",
+      "unmetNeed": "Very High",
+      "marketSize2024": 8.9,
+      "marketSize2030": 23.4,
+      "cagr": 17.5,
+      "keyDrugs": [
+        "lecanemab",
+        "donanemab",
+        "aducanumab"
+      ],
+      "keyTrials": 893,
+      "keyCompanies": [
+        "Eisai",
+        "Biogen",
+        "Eli Lilly"
+      ],
+      "description": "Alzheimer's disease is the leading cause of dementia, characterized by amyloid plaques and neurofibrillary tangles. Anti-amyloid therapies represent a new era of disease-modifying treatment."
+    },
+    {
+      "id": 5,
+      "name": "Asthma",
+      "aliases": "Bronchial Asthma",
+      "icd10": "J45",
+      "meshId": "D001249",
+      "prevalence": "262M",
+      "incidence": "~7M/yr",
+      "therapyArea": "Respiratory",
+      "category": "Inflammatory",
+      "unmetNeed": "Moderate",
+      "marketSize2024": 22.1,
+      "marketSize2030": 35.7,
+      "cagr": 8.2,
+      "keyDrugs": [
+        "dupilumab",
+        "tezepelumab",
+        "benralizumab"
+      ],
+      "keyTrials": 2156,
+      "keyCompanies": [
+        "AstraZeneca",
+        "Sanofi",
+        "GSK"
+      ],
+      "description": "Asthma is a chronic airway disease driven by type 2 inflammation. Biologic therapies targeting IgE, IL-5, IL-4/13, and TSLP have revolutionized severe asthma management."
+    },
+    {
+      "id": 6,
+      "name": "COPD",
+      "aliases": "Chronic Obstructive Pulmonary Disease",
+      "icd10": "J44",
+      "meshId": "D029424",
+      "prevalence": "391M",
+      "incidence": "~3M deaths/yr",
+      "therapyArea": "Respiratory",
+      "category": "Inflammatory",
+      "unmetNeed": "High",
+      "marketSize2024": 16.8,
+      "marketSize2030": 26.2,
+      "cagr": 7.7,
+      "keyDrugs": [
+        "dupilumab",
+        "ensifentrine",
+        "itepekimab"
+      ],
+      "keyTrials": 1423,
+      "keyCompanies": [
+        "Sanofi",
+        "AstraZeneca",
+        "Verona Pharma"
+      ],
+      "description": "COPD is a progressive inflammatory airway disease driven by environmental exposures. Dupilumab approval in 2024 marked the first biologic for COPD with type 2 inflammation."
+    }
+  ],
+  "COMPANY_BASE_ROWS": [
+    {
+      "companyName": "1200 Pharma LLC",
+      "entityType": "Private",
+      "businessType": "Drug Company",
+      "country": "United States",
+      "employees": 0,
+      "incYear": "",
+      "marketCap": "0.00",
+      "phone": "",
+      "email": "",
+      "website": ""
+    },
+    {
+      "companyName": "13therapeutics Inc",
+      "entityType": "Private",
+      "businessType": "Drug Company",
+      "country": "United States",
+      "employees": 0,
+      "incYear": "",
+      "marketCap": "0.00",
+      "phone": "1 503 5254887",
+      "email": "info@13therapeutics...",
+      "website": "www.13therapeutics...."
+    },
+    {
+      "companyName": "14ner Oncology Inc",
+      "entityType": "Private",
+      "businessType": "Drug Company",
+      "country": "United States",
+      "employees": 0,
+      "incYear": "",
+      "marketCap": "0.00",
+      "phone": "",
+      "email": "",
+      "website": ""
+    },
+    {
+      "companyName": "180 Life Corp",
+      "entityType": "Private",
+      "businessType": "Drug Company",
+      "country": "United States",
+      "employees": 0,
+      "incYear": "",
+      "marketCap": "0.00",
+      "phone": "",
+      "email": "",
+      "website": ""
+    },
+    {
+      "companyName": "1st Bio Therapeutics Inc",
+      "entityType": "Private",
+      "businessType": "Drug Company",
+      "country": "Korea South",
+      "employees": 0,
+      "incYear": "",
+      "marketCap": "0.00",
+      "phone": "",
+      "email": "",
+      "website": ""
+    },
+    {
+      "companyName": "21st Century Therapeutics Inc",
+      "entityType": "Private",
+      "businessType": "Drug Company",
+      "country": "United States",
+      "employees": 0,
+      "incYear": "",
+      "marketCap": "0.00",
+      "phone": "",
+      "email": "",
+      "website": ""
+    },
+    {
+      "companyName": "2A Pharma AB",
+      "entityType": "Private",
+      "businessType": "Drug Company",
+      "country": "Sweden",
+      "employees": 0,
+      "incYear": "",
+      "marketCap": "0.00",
+      "phone": "",
+      "email": "",
+      "website": ""
+    },
+    {
+      "companyName": "2care4 ApS",
+      "entityType": "Private",
+      "businessType": "Drug Company",
+      "country": "Denmark",
+      "employees": 0,
+      "incYear": "",
+      "marketCap": "0.00",
+      "phone": "",
+      "email": "",
+      "website": ""
+    },
+    {
+      "companyName": "2Seventy Bio Inc",
+      "entityType": "Public",
+      "businessType": "Drug Company",
+      "country": "United States",
+      "employees": 0,
+      "incYear": "",
+      "marketCap": "0.00",
+      "phone": "",
+      "email": "",
+      "website": ""
+    },
+    {
+      "companyName": "3-D Matrix Ltd",
+      "entityType": "Public",
+      "businessType": "Drug Company",
+      "country": "Japan",
+      "employees": 69,
+      "incYear": "",
+      "marketCap": "0.00",
+      "phone": "",
+      "email": "",
+      "website": ""
+    }
+  ],
+  "COMPANY_FINANCE_ROWS": [
+    {
+      "companyName": "2Seventy Bio Inc",
+      "currency": "USD/Shares",
+      "years": {
+        "2021": {
+          "annRev": "68.100M",
+          "rd": "202.440M",
+          "opInc": "-140.550M"
+        },
+        "2022": {
+          "annRev": "53.515M",
+          "costRev": "53.515M",
+          "rd": "310.228M",
+          "opInc": "-278.219M",
+          "netInc": "-262.314M"
+        },
+        "2025": {
+          "annRev": "",
+          "costRev": "",
+          "sga": "",
+          "rd": "",
+          "otherExp": "",
+          "totalOpExp": "",
+          "opInc": "",
+          "othInc": "",
+          "preTaxInc": "",
+          "netInc": "",
+          "eps": "",
+          "basicShr": "",
+          "dilShr": ""
+        }
+      }
+    },
+    {
+      "companyName": "4D Molecular T...",
+      "currency": "USD/Shares",
+      "years": {
+        "2021": {
+          "annRev": "8.020M",
+          "rd": "67.117M",
+          "opInc": "-70.455M"
+        },
+        "2022": {
+          "annRev": "12.840M",
+          "rd": "90.304M",
+          "opInc": "-102.244M",
+          "netInc": "-91.130M"
+        },
+        "2025": {
+          "annRev": "85.209M",
+          "costRev": "85.209M",
+          "sga": "",
+          "rd": "195.696M",
+          "otherExp": "",
+          "totalOpExp": "",
+          "opInc": "-159.547M",
+          "othInc": "19.438M",
+          "preTaxInc": "",
+          "netInc": "-140.109M",
+          "eps": "-0.000002M",
+          "basicShr": "57.93018M",
+          "dilShr": "57.93018M"
+        }
+      }
+    },
+    {
+      "companyName": "Aadi Bioscience...",
+      "currency": "USD/Shares",
+      "years": {
+        "2021": {
+          "annRev": "0.000M",
+          "sga": "21.100M",
+          "netInc": "-39.200M"
+        },
+        "2022": {
+          "annRev": "15.100M",
+          "sga": "35.200M",
+          "opInc": "-84.300M"
+        },
+        "2025": {
+          "annRev": "7.145M",
+          "costRev": "7.145M",
+          "sga": "29.822M",
+          "rd": "",
+          "otherExp": "",
+          "totalOpExp": "",
+          "opInc": "-114.40M",
+          "othInc": "",
+          "preTaxInc": "-20.596M",
+          "netInc": "-20.596M",
+          "eps": "-0.00M",
+          "basicShr": "61.886765M",
+          "dilShr": "61.886765M"
+        }
+      }
+    },
+    {
+      "companyName": "Abbott Laborat...",
+      "currency": "USD/Shares",
+      "years": {
+        "2021": {
+          "annRev": "43,075.00M",
+          "netInc": "7,071.00M"
+        },
+        "2022": {
+          "annRev": "43,653.00M",
+          "netInc": "6,933.00M",
+          "eps": "3.91"
+        },
+        "2025": {
+          "annRev": "44,328.00M",
+          "costRev": "44,328.00M",
+          "sga": "12,332.00M",
+          "rd": "",
+          "otherExp": "",
+          "totalOpExp": "",
+          "opInc": "8,053.00M",
+          "othInc": "",
+          "preTaxInc": "8,466.00M",
+          "netInc": "6,524.00M",
+          "eps": "0.000004M",
+          "basicShr": "1,741.00M",
+          "dilShr": "1,748.00M"
+        }
+      }
+    },
+    {
+      "companyName": "AbbVie Inc",
+      "currency": "USD/Shares",
+      "years": {
+        "2021": {
+          "annRev": "56,197.00M",
+          "netInc": "11,542.00M"
+        },
+        "2022": {
+          "annRev": "58,054.00M",
+          "netInc": "11,836.00M"
+        },
+        "2025": {
+          "annRev": "",
+          "costRev": "",
+          "sga": "14,010.00M",
+          "rd": "9,096.00M",
+          "otherExp": "",
+          "totalOpExp": "",
+          "opInc": "15,075.00M",
+          "othInc": "",
+          "preTaxInc": "6,597.00M",
+          "netInc": "4,226.00M",
+          "eps": "0.000002M",
+          "basicShr": "1,769.00M",
+          "dilShr": "1,773.00M"
+        }
+      }
+    },
+    {
+      "companyName": "AbCellera Biolo...",
+      "currency": "USD/Shares",
+      "years": {
+        "2021": {
+          "annRev": "375.200M",
+          "netInc": "153.500M"
+        },
+        "2022": {
+          "annRev": "485.400M",
+          "netInc": "158.500M"
+        },
+        "2025": {
+          "annRev": "75.128M",
+          "costRev": "75.128M",
+          "sga": "",
+          "rd": "",
+          "otherExp": "",
+          "totalOpExp": "",
+          "opInc": "-217.103M",
+          "othInc": "39.508M",
+          "preTaxInc": "-177.595M",
+          "netInc": "-146.412M",
+          "eps": "-0.00M",
+          "basicShr": "298.707082M",
+          "dilShr": "298.707082M"
+        }
+      }
+    },
+    {
+      "companyName": "Abeona Therap...",
+      "currency": "USD/Shares",
+      "years": {
+        "2021": {
+          "annRev": "0.000M",
+          "netInc": "-48.300M"
+        },
+        "2022": {
+          "annRev": "0.220M",
+          "netInc": "-51.700M"
+        },
+        "2025": {
+          "annRev": "5.82M",
+          "costRev": "5.82M",
+          "sga": "65.031M",
+          "rd": "",
+          "otherExp": "",
+          "totalOpExp": "",
+          "opInc": "-89.448M",
+          "othInc": "0.41M",
+          "preTaxInc": "71.283M",
+          "netInc": "71.183M",
+          "eps": "0.000001M",
+          "basicShr": "52.952917M",
+          "dilShr": "66.135821M"
+        }
+      }
+    },
+    {
+      "companyName": "ABVC BioPharm...",
+      "currency": "USD/Shares",
+      "years": {
+        "2021": {
+          "annRev": "0.000M",
+          "netInc": "-7.480M"
+        },
+        "2022": {
+          "annRev": "0.000M",
+          "netInc": "-9.208M"
+        },
+        "2025": {
+          "annRev": "",
+          "costRev": "",
+          "sga": "2.887358M",
+          "rd": "",
+          "otherExp": "",
+          "totalOpExp": "",
+          "opInc": "-7.151259M",
+          "othInc": "-1.201546M",
+          "preTaxInc": "-8.352805M",
+          "netInc": "-7.908554M",
+          "eps": "-0.00M",
+          "basicShr": "20.108944M",
+          "dilShr": "20.108944M"
+        }
+      }
+    },
+    {
+      "companyName": "AC Immune SA",
+      "currency": "USD/Shares",
+      "years": {
+        "2021": {
+          "annRev": "12.400M",
+          "netInc": "-53.900M"
+        },
+        "2022": {
+          "annRev": "13.700M",
+          "netInc": "-56.100M"
+        },
+        "2025": {
+          "annRev": "",
+          "costRev": "",
+          "sga": "",
+          "rd": "",
+          "otherExp": "",
+          "totalOpExp": "",
+          "opInc": "",
+          "othInc": "",
+          "preTaxInc": "",
+          "netInc": "",
+          "eps": "",
+          "basicShr": "",
+          "dilShr": ""
+        }
+      }
+    },
+    {
+      "companyName": "Acadia Pharma...",
+      "currency": "USD/Shares",
+      "years": {
+        "2021": {
+          "annRev": "484.100M",
+          "netInc": "-167.900M"
+        },
+        "2022": {
+          "annRev": "517.200M",
+          "netInc": "-216.300M"
+        },
+        "2025": {
+          "annRev": "1,071.505M",
+          "costRev": "1,071.505M",
+          "sga": "548.894M",
+          "rd": "",
+          "otherExp": "",
+          "totalOpExp": "",
+          "opInc": "104.811M",
+          "othInc": "",
+          "preTaxInc": "138.904M",
+          "netInc": "391.00M",
+          "eps": "0.000002M",
+          "basicShr": "168.356M",
+          "dilShr": "169.919M"
+        }
+      }
+    }
+  ],
+  "COMPANY_BALANCE_ROWS": [
+    {
+      "companyName": "2Seventy Bio Inc",
+      "currency": "USD/Shares",
+      "years": {
+        "2021": {
+          "curAssets": "—",
+          "totAssets": "—",
+          "cash": "—",
+          "curLiab": "—",
+          "totEquity": "—"
+        },
+        "2022": {
+          "curAssets": "—",
+          "totAssets": "—",
+          "cash": "—",
+          "curLiab": "—",
+          "totEquity": "—"
+        },
+        "2025": {
+          "curAssets": "",
+          "totAssets": "",
+          "cash": "",
+          "cashEquiv": "",
+          "goodwill": "",
+          "curLiab": "",
+          "totLiab": "",
+          "ltDebt": "",
+          "taxLiab": "",
+          "ltTaxLiab": "",
+          "totEquity": "",
+          "liabEq": ""
+        }
+      }
+    },
+    {
+      "companyName": "4D Molecular T...",
+      "currency": "USD/Shares",
+      "years": {
+        "2021": {
+          "curAssets": "—",
+          "totAssets": "—",
+          "cash": "—",
+          "curLiab": "—",
+          "totEquity": "—"
+        },
+        "2022": {
+          "curAssets": "—",
+          "totAssets": "—",
+          "cash": "—",
+          "curLiab": "—",
+          "totEquity": "—"
+        },
+        "2025": {
+          "curAssets": "413.134M",
+          "totAssets": "566.711M",
+          "cash": "0",
+          "cashEquiv": "",
+          "goodwill": "",
+          "curLiab": "43.985M",
+          "totLiab": "26.874M",
+          "ltDebt": "",
+          "taxLiab": "",
+          "ltTaxLiab": "",
+          "totEquity": "505.664M",
+          "liabEq": "566.711M"
+        }
+      }
+    },
+    {
+      "companyName": "Aadi Bioscience...",
+      "currency": "USD/Shares",
+      "years": {
+        "2021": {
+          "curAssets": "—",
+          "totAssets": "—",
+          "cash": "—",
+          "curLiab": "—",
+          "totEquity": "—"
+        },
+        "2022": {
+          "curAssets": "—",
+          "totAssets": "—",
+          "cash": "—",
+          "curLiab": "—",
+          "totEquity": "—"
+        },
+        "2025": {
+          "curAssets": "149.013M",
+          "totAssets": "150.83M",
+          "cash": "0",
+          "cashEquiv": "",
+          "goodwill": "",
+          "curLiab": "14.519M",
+          "totLiab": "13.602M",
+          "ltDebt": "",
+          "taxLiab": "",
+          "ltTaxLiab": "",
+          "totEquity": "136.311M",
+          "liabEq": "150.83M"
+        }
+      }
+    },
+    {
+      "companyName": "Abbott Laborat...",
+      "currency": "USD/Shares",
+      "years": {
+        "2021": {
+          "curAssets": "—",
+          "totAssets": "—",
+          "cash": "—",
+          "curLiab": "—",
+          "totEquity": "—"
+        },
+        "2022": {
+          "curAssets": "—",
+          "totAssets": "—",
+          "cash": "—",
+          "curLiab": "—",
+          "totEquity": "—"
+        },
+        "2025": {
+          "curAssets": "25,996.00M",
+          "totAssets": "86,713.00M",
+          "cash": "0",
+          "cashEquiv": "8,522.00M",
+          "goodwill": "24,035.00M",
+          "curLiab": "16,496.00M",
+          "totLiab": "",
+          "ltDebt": "3,033.00M",
+          "taxLiab": "",
+          "ltTaxLiab": "",
+          "totEquity": "52,130.00M",
+          "liabEq": "86,713.00M"
+        }
+      }
+    },
+    {
+      "companyName": "AbbVie Inc",
+      "currency": "USD/Shares",
+      "years": {
+        "2021": {
+          "curAssets": "—",
+          "totAssets": "—",
+          "cash": "—",
+          "curLiab": "—",
+          "totEquity": "—"
+        },
+        "2022": {
+          "curAssets": "—",
+          "totAssets": "—",
+          "cash": "—",
+          "curLiab": "—",
+          "totEquity": "—"
+        },
+        "2025": {
+          "curAssets": "29,062.00M",
+          "totAssets": "133,960.00M",
+          "cash": "0",
+          "cashEquiv": "5,229.00M",
+          "goodwill": "35,640.00M",
+          "curLiab": "43,289.00M",
+          "totLiab": "",
+          "ltDebt": "",
+          "taxLiab": "2,389.00M",
+          "ltTaxLiab": "",
+          "totEquity": "-3,270.00M",
+          "liabEq": "133,960.00M"
+        }
+      }
+    },
+    {
+      "companyName": "AbCellera Biolo...",
+      "currency": "USD/Shares",
+      "years": {
+        "2021": {
+          "curAssets": "—",
+          "totAssets": "—",
+          "cash": "—",
+          "curLiab": "—",
+          "totEquity": "—"
+        },
+        "2022": {
+          "curAssets": "—",
+          "totAssets": "—",
+          "cash": "—",
+          "curLiab": "—",
+          "totEquity": "—"
+        },
+        "2025": {
+          "curAssets": "728.232M",
+          "totAssets": "1,356.95M",
+          "cash": "0",
+          "cashEquiv": "153.513M",
+          "goodwill": "47.806M",
+          "curLiab": "64.307M",
+          "totLiab": "",
+          "ltDebt": "",
+          "taxLiab": "9.115M",
+          "ltTaxLiab": "",
+          "totEquity": "966.904M",
+          "liabEq": "1,356.95M"
+        }
+      }
+    },
+    {
+      "companyName": "Abeona Therap...",
+      "currency": "USD/Shares",
+      "years": {
+        "2021": {
+          "curAssets": "—",
+          "totAssets": "—",
+          "cash": "—",
+          "curLiab": "—",
+          "totEquity": "—"
+        },
+        "2022": {
+          "curAssets": "—",
+          "totAssets": "—",
+          "cash": "—",
+          "curLiab": "—",
+          "totEquity": "—"
+        },
+        "2025": {
+          "curAssets": "204.906M",
+          "totAssets": "219.57M",
+          "cash": "0",
+          "cashEquiv": "78.437M",
+          "goodwill": "",
+          "curLiab": "29.57M",
+          "totLiab": "8.467M",
+          "ltDebt": "12.222M",
+          "taxLiab": "",
+          "ltTaxLiab": "",
+          "totEquity": "159.216M",
+          "liabEq": "219.57M"
+        }
+      }
+    },
+    {
+      "companyName": "ABVC BioPharm...",
+      "currency": "USD/Shares",
+      "years": {
+        "2021": {
+          "curAssets": "—",
+          "totAssets": "—",
+          "cash": "—",
+          "curLiab": "—",
+          "totEquity": "—"
+        },
+        "2022": {
+          "curAssets": "—",
+          "totAssets": "—",
+          "cash": "—",
+          "curLiab": "—",
+          "totEquity": "—"
+        },
+        "2025": {
+          "curAssets": "2.501343M",
+          "totAssets": "21.062203M",
+          "cash": "0",
+          "cashEquiv": "1.326985M",
+          "goodwill": "",
+          "curLiab": "6.163976M",
+          "totLiab": "",
+          "ltDebt": "",
+          "taxLiab": "",
+          "ltTaxLiab": "",
+          "totEquity": "11.111861M",
+          "liabEq": "21.062203M"
+        }
+      }
+    },
+    {
+      "companyName": "AC Immune SA",
+      "currency": "USD/Shares",
+      "years": {
+        "2021": {
+          "curAssets": "—",
+          "totAssets": "—",
+          "cash": "—",
+          "curLiab": "—",
+          "totEquity": "—"
+        },
+        "2022": {
+          "curAssets": "—",
+          "totAssets": "—",
+          "cash": "—",
+          "curLiab": "—",
+          "totEquity": "—"
+        },
+        "2025": {
+          "curAssets": "",
+          "totAssets": "",
+          "cash": "",
+          "cashEquiv": "",
+          "goodwill": "",
+          "curLiab": "",
+          "totLiab": "",
+          "ltDebt": "",
+          "taxLiab": "",
+          "ltTaxLiab": "",
+          "totEquity": "",
+          "liabEq": ""
+        }
+      }
+    },
+    {
+      "companyName": "Acadia Pharma...",
+      "currency": "USD/Shares",
+      "years": {
+        "2021": {
+          "curAssets": "—",
+          "totAssets": "—",
+          "cash": "—",
+          "curLiab": "—",
+          "totEquity": "—"
+        },
+        "2022": {
+          "curAssets": "—",
+          "totAssets": "—",
+          "cash": "—",
+          "curLiab": "—",
+          "totEquity": "—"
+        },
+        "2025": {
+          "curAssets": "1,062.113M",
+          "totAssets": "1,564.195M",
+          "cash": "0",
+          "cashEquiv": "",
+          "goodwill": "",
+          "curLiab": "277.114M",
+          "totLiab": "266.211M",
+          "ltDebt": "",
+          "taxLiab": "",
+          "ltTaxLiab": "",
+          "totEquity": "1,227.39M",
+          "liabEq": "1,564.195M"
+        }
+      }
+    }
+  ],
+  "COMPANY_CASH_ROWS": [
+    {
+      "companyName": "2Seventy Bio Inc",
+      "currency": "USD/Shares",
+      "years": {
+        "2021": {
+          "cashEoy": "—",
+          "invCash": "—",
+          "ppePurch": "—",
+          "dividends": "—"
+        },
+        "2022": {
+          "cashEoy": "—",
+          "invCash": "—",
+          "ppePurch": "—",
+          "dividends": "—"
+        },
+        "2025": {
+          "depAmort": "",
+          "defTax": "",
+          "debtRepay": "",
+          "dividends": "",
+          "cashEoy": "",
+          "invCash": "",
+          "ppePurch": "",
+          "ppeDa": "",
+          "ppeGross": "",
+          "stockRepurch": "",
+          "repurchRem": ""
+        }
+      }
+    },
+    {
+      "companyName": "4D Molecular T...",
+      "currency": "USD/Shares",
+      "years": {
+        "2021": {
+          "cashEoy": "—",
+          "invCash": "—",
+          "ppePurch": "—",
+          "dividends": "—"
+        },
+        "2022": {
+          "cashEoy": "—",
+          "invCash": "—",
+          "ppePurch": "—",
+          "dividends": "—"
+        },
+        "2025": {
+          "depAmort": "",
+          "defTax": "",
+          "debtRepay": "",
+          "dividends": "",
+          "cashEoy": "60.241M",
+          "invCash": "-92.973M",
+          "ppePurch": "0.536M",
+          "ppeDa": "",
+          "ppeGross": "",
+          "stockRepurch": "",
+          "repurchRem": ""
+        }
+      }
+    },
+    {
+      "companyName": "Aadi Bioscience...",
+      "currency": "USD/Shares",
+      "years": {
+        "2021": {
+          "cashEoy": "—",
+          "invCash": "—",
+          "ppePurch": "—",
+          "dividends": "—"
+        },
+        "2022": {
+          "cashEoy": "—",
+          "invCash": "—",
+          "ppePurch": "—",
+          "dividends": "—"
+        },
+        "2025": {
+          "depAmort": "0.079M",
+          "defTax": "",
+          "debtRepay": "",
+          "dividends": "",
+          "cashEoy": "37.568M",
+          "invCash": "11.891M",
+          "ppePurch": "0.552M",
+          "ppeDa": "",
+          "ppeGross": "",
+          "stockRepurch": "",
+          "repurchRem": ""
+        }
+      }
+    },
+    {
+      "companyName": "Abbott Laborat...",
+      "currency": "USD/Shares",
+      "years": {
+        "2021": {
+          "cashEoy": "—",
+          "invCash": "—",
+          "ppePurch": "—",
+          "dividends": "—"
+        },
+        "2022": {
+          "cashEoy": "—",
+          "invCash": "—",
+          "ppePurch": "—",
+          "dividends": "—"
+        },
+        "2025": {
+          "depAmort": "",
+          "defTax": "",
+          "debtRepay": "",
+          "dividends": "4,116.00M",
+          "cashEoy": "8,522.00M",
+          "invCash": "-2,422.00M",
+          "ppePurch": "2,171.00M",
+          "ppeDa": "",
+          "ppeGross": "",
+          "stockRepurch": "893.00M",
+          "repurchRem": ""
+        }
+      }
+    },
+    {
+      "companyName": "AbbVie Inc",
+      "currency": "USD/Shares",
+      "years": {
+        "2021": {
+          "cashEoy": "—",
+          "invCash": "—",
+          "ppePurch": "—",
+          "dividends": "—"
+        },
+        "2022": {
+          "cashEoy": "—",
+          "invCash": "—",
+          "ppePurch": "—",
+          "dividends": "—"
+        },
+        "2025": {
+          "depAmort": "",
+          "defTax": "",
+          "debtRepay": "",
+          "dividends": "",
+          "cashEoy": "5,229.00M",
+          "invCash": "-6,643.00M",
+          "ppePurch": "1,214.00M",
+          "ppeDa": "",
+          "ppeGross": "",
+          "stockRepurch": "980.00M",
+          "repurchRem": ""
+        }
+      }
+    },
+    {
+      "companyName": "AbCellera Biolo...",
+      "currency": "USD/Shares",
+      "years": {
+        "2021": {
+          "cashEoy": "—",
+          "invCash": "—",
+          "ppePurch": "—",
+          "dividends": "—"
+        },
+        "2022": {
+          "cashEoy": "—",
+          "invCash": "—",
+          "ppePurch": "—",
+          "dividends": "—"
+        },
+        "2025": {
+          "depAmort": "",
+          "defTax": "",
+          "debtRepay": "",
+          "dividends": "",
+          "cashEoy": "",
+          "invCash": "87.75M",
+          "ppePurch": "42.772M",
+          "ppeDa": "",
+          "ppeGross": "",
+          "stockRepurch": "",
+          "repurchRem": ""
+        }
+      }
+    },
+    {
+      "companyName": "Abeona Therap...",
+      "currency": "USD/Shares",
+      "years": {
+        "2021": {
+          "cashEoy": "—",
+          "invCash": "—",
+          "ppePurch": "—",
+          "dividends": "—"
+        },
+        "2022": {
+          "cashEoy": "—",
+          "invCash": "—",
+          "ppePurch": "—",
+          "dividends": "—"
+        },
+        "2025": {
+          "depAmort": "2.549M",
+          "defTax": "",
+          "debtRepay": "",
+          "dividends": "",
+          "cashEoy": "78.437M",
+          "invCash": "105.028M",
+          "ppePurch": "7.975M",
+          "ppeDa": "",
+          "ppeGross": "",
+          "stockRepurch": "",
+          "repurchRem": ""
+        }
+      }
+    },
+    {
+      "companyName": "ABVC BioPharm...",
+      "currency": "USD/Shares",
+      "years": {
+        "2021": {
+          "cashEoy": "—",
+          "invCash": "—",
+          "ppePurch": "—",
+          "dividends": "—"
+        },
+        "2022": {
+          "cashEoy": "—",
+          "invCash": "—",
+          "ppePurch": "—",
+          "dividends": "—"
+        },
+        "2025": {
+          "depAmort": "",
+          "defTax": "",
+          "debtRepay": "",
+          "dividends": "",
+          "cashEoy": "0.68148M",
+          "invCash": "-1.20879M",
+          "ppePurch": "",
+          "ppeDa": "",
+          "ppeGross": "",
+          "stockRepurch": "",
+          "repurchRem": ""
+        }
+      }
+    },
+    {
+      "companyName": "AC Immune SA",
+      "currency": "USD/Shares",
+      "years": {
+        "2021": {
+          "cashEoy": "—",
+          "invCash": "—",
+          "ppePurch": "—",
+          "dividends": "—"
+        },
+        "2022": {
+          "cashEoy": "—",
+          "invCash": "—",
+          "ppePurch": "—",
+          "dividends": "—"
+        },
+        "2025": {
+          "depAmort": "",
+          "defTax": "",
+          "debtRepay": "",
+          "dividends": "",
+          "cashEoy": "",
+          "invCash": "",
+          "ppePurch": "",
+          "ppeDa": "",
+          "ppeGross": "",
+          "stockRepurch": "",
+          "repurchRem": ""
+        }
+      }
+    },
+    {
+      "companyName": "Acadia Pharma...",
+      "currency": "USD/Shares",
+      "years": {
+        "2021": {
+          "cashEoy": "—",
+          "invCash": "—",
+          "ppePurch": "—",
+          "dividends": "—"
+        },
+        "2022": {
+          "cashEoy": "—",
+          "invCash": "—",
+          "ppePurch": "—",
+          "dividends": "—"
+        },
+        "2025": {
+          "depAmort": "",
+          "defTax": "-249.879M",
+          "debtRepay": "",
+          "dividends": "",
+          "cashEoy": "177.695M",
+          "invCash": "-302.564M",
+          "ppePurch": "4.69M",
+          "ppeDa": "",
+          "ppeGross": "",
+          "stockRepurch": "",
+          "repurchRem": ""
+        }
+      }
+    }
+  ],
+  "TRIAL_SUBTAB_ROWS": {
+    "Basic": [
+      {
+        "nctId": "NCT01295827",
+        "trialTitle": "A Study of Pembrolizumab (MK-3475) in Participants With Progressive Locally Advanced or Metastatic Carcinoma, Melanoma, or Non-small Cell Lung Carcinoma (P07990/MK-3475-001/KEYNOTE-001)",
+        "status": "Terminated",
+        "studyType": "INTERVENTIONAL",
+        "sponsor": "Merck Sharp & Dohme LLC",
+        "phase": "Phase I",
+        "startDate": "04-Mar-11",
+        "primaryCompletionDate": "05-Nov-18"
+      },
+      {
+        "nctId": "NCT00000105",
+        "trialTitle": "Vaccination With Tetanus and KLH to Assess Immune Responses.",
+        "status": "Terminated",
+        "studyType": "OBSERVATIONAL",
+        "sponsor": "Masonic Cancer Center, University of Minnesota",
+        "phase": "Phase II",
+        "startDate": "01-Jan-95",
+        "primaryCompletionDate": "01-Jan-00"
+      },
+      {
+        "nctId": "NCT00000106",
+        "trialTitle": "41.8 Degree Centigrade Whole Body Hyperthermia for the Treatment of Rheumatoid Diseases",
+        "status": "Unknown status",
+        "studyType": "INTERVENTIONAL",
+        "sponsor": "National Center for Research Resources (NCRR)",
+        "phase": "Phase II",
+        "startDate": "01-Jan-96",
+        "primaryCompletionDate": "01-Jan-02"
+      },
+      {
+        "nctId": "NCT02477397",
+        "trialTitle": "A Study of Dupilumab in Patients With Moderate to Severe Chronic Obstructive Pulmonary Disease (COPD)",
+        "status": "Completed",
+        "studyType": "INTERVENTIONAL",
+        "sponsor": "Sanofi",
+        "phase": "Phase II",
+        "startDate": "15-Jul-15",
+        "primaryCompletionDate": "10-Mar-19"
+      },
+      {
+        "nctId": "NCT05946044",
+        "trialTitle": "Efficacy and Safety of Tezepelumab in Adults With Severe Uncontrolled Asthma With or Without Nasal Polyposis",
+        "status": "Recruiting",
+        "studyType": "INTERVENTIONAL",
+        "sponsor": "AstraZeneca",
+        "phase": "Phase III",
+        "startDate": "01-Aug-23",
+        "primaryCompletionDate": "01-Dec-26"
+      },
+      {
+        "nctId": "NCT00000102",
+        "trialTitle": "Congenital Adrenal Hyperplasia: Calcium Channel Blockade",
+        "status": "Completed",
+        "studyType": "INTERVENTIONAL",
+        "sponsor": "National Center for Research Resources",
+        "phase": "Phase 2",
+        "startDate": "Jan-1997",
+        "primaryCompletionDate": "Jul-1999"
+      },
+      {
+        "nctId": "NCT00000104",
+        "trialTitle": "Attention and Memory Measures in Visual Function",
+        "status": "Completed",
+        "studyType": "OBSERVATIONAL",
+        "sponsor": "National Eye Institute (NEI)",
+        "phase": "N/A",
+        "startDate": "Mar-1998",
+        "primaryCompletionDate": "Nov-2001"
+      },
+      {
+        "nctId": "NCT00000125",
+        "trialTitle": "Primary Open-Angle Glaucoma in Hypotensive Patients",
+        "status": "Completed",
+        "studyType": "OBSERVATIONAL",
+        "sponsor": "National Eye Institute (NEI)",
+        "phase": "N/A",
+        "startDate": "Sep-1999",
+        "primaryCompletionDate": "Nov-2005"
+      },
+      {
+        "nctId": "NCT00000134",
+        "trialTitle": "Morbidity in Long-Term Follow-Up Patients",
+        "status": "Completed",
+        "studyType": "OBSERVATIONAL",
+        "sponsor": "Baylor College of Medicine",
+        "phase": "N/A",
+        "startDate": "Jun-2000",
+        "primaryCompletionDate": "Dec-2006"
+      },
+      {
+        "nctId": "NCT00001277",
+        "trialTitle": "Primary Hyperparathyroidism Imaging and Withdrawal Flow",
+        "status": "Completed",
+        "studyType": "INTERVENTIONAL",
+        "sponsor": "National Institutes of Health Clinical Center",
+        "phase": "Phase 2",
+        "startDate": "Apr-2001",
+        "primaryCompletionDate": "May-2007"
+      }
+    ],
+    "Study Design": [
+      {
+        "nctId": "NCT00000105",
+        "studyType": "OBSERVATIONAL",
+        "phases": "",
+        "allocation": "",
+        "interventionModel": "",
+        "primaryPurpose": "",
+        "masking": "",
+        "whoMasked": "",
+        "enrollmentCount": "",
+        "enrollmentType": "",
+        "patientRegistry": ""
+      },
+      {
+        "nctId": "NCT00000106",
+        "studyType": "INTERVENTIONAL",
+        "phases": "Phase 1",
+        "allocation": "Randomized",
+        "interventionModel": "Parallel Assignment",
+        "primaryPurpose": "Treatment",
+        "masking": "None",
+        "whoMasked": "",
+        "enrollmentCount": "25",
+        "enrollmentType": "Actual",
+        "patientRegistry": "No"
+      },
+      {
+        "nctId": "NCT00000107",
+        "studyType": "OBSERVATIONAL",
+        "phases": "",
+        "allocation": "",
+        "interventionModel": "",
+        "primaryPurpose": "",
+        "masking": "",
+        "whoMasked": "",
+        "enrollmentCount": "180",
+        "enrollmentType": "Actual",
+        "patientRegistry": "No"
+      },
+      {
+        "nctId": "NCT00000108",
+        "studyType": "INTERVENTIONAL",
+        "phases": "N/A",
+        "allocation": "Randomized",
+        "interventionModel": "Parallel Assignment",
+        "primaryPurpose": "Prevention",
+        "masking": "Single",
+        "whoMasked": "Participant",
+        "enrollmentCount": "96",
+        "enrollmentType": "Actual",
+        "patientRegistry": "No"
+      },
+      {
+        "nctId": "NCT00000110",
+        "studyType": "INTERVENTIONAL",
+        "phases": "Phase 2",
+        "allocation": "Randomized",
+        "interventionModel": "Crossover Assignment",
+        "primaryPurpose": "Diagnostic",
+        "masking": "Double",
+        "whoMasked": "Participant, Investigator",
+        "enrollmentCount": "42",
+        "enrollmentType": "Actual",
+        "patientRegistry": "No"
+      },
+      {
+        "nctId": "NCT00000111",
+        "studyType": "INTERVENTIONAL",
+        "phases": "Phase 3",
+        "allocation": "Randomized",
+        "interventionModel": "Parallel Assignment",
+        "primaryPurpose": "Treatment",
+        "masking": "Double",
+        "whoMasked": "Participant, Care Provider",
+        "enrollmentCount": "320",
+        "enrollmentType": "Anticipated",
+        "patientRegistry": "No"
+      },
+      {
+        "nctId": "NCT00000112",
+        "studyType": "OBSERVATIONAL",
+        "phases": "",
+        "allocation": "",
+        "interventionModel": "",
+        "primaryPurpose": "",
+        "masking": "",
+        "whoMasked": "",
+        "enrollmentCount": "610",
+        "enrollmentType": "Actual",
+        "patientRegistry": "Yes"
+      },
+      {
+        "nctId": "NCT00000102",
+        "studyType": "INTERVENTIONAL",
+        "phases": "Phase 2",
+        "allocation": "Randomized",
+        "interventionModel": "Parallel Assignment",
+        "primaryPurpose": "Treatment",
+        "masking": "None",
+        "whoMasked": "",
+        "enrollmentCount": "64",
+        "enrollmentType": "Actual",
+        "patientRegistry": "No"
+      },
+      {
+        "nctId": "NCT00000104",
+        "studyType": "OBSERVATIONAL",
+        "phases": "",
+        "allocation": "",
+        "interventionModel": "",
+        "primaryPurpose": "",
+        "masking": "",
+        "whoMasked": "",
+        "enrollmentCount": "120",
+        "enrollmentType": "Actual",
+        "patientRegistry": "No"
+      },
+      {
+        "nctId": "NCT00000113",
+        "studyType": "INTERVENTIONAL",
+        "phases": "N/A",
+        "allocation": "Non-Randomized",
+        "interventionModel": "Single Group Assignment",
+        "primaryPurpose": "Screening",
+        "masking": "None",
+        "whoMasked": "",
+        "enrollmentCount": "88",
+        "enrollmentType": "Actual",
+        "patientRegistry": "No"
+      }
+    ],
+    "Interventions": [
+      {
+        "nctId": "NCT00000102",
+        "type": "DRUG",
+        "name": "Nifedipine",
+        "description": "",
+        "armGroupLabels": "",
+        "otherNames": ""
+      },
+      {
+        "nctId": "NCT00000104",
+        "type": "PROCEDURE",
+        "name": "ERP measures of attention and memory",
+        "description": "",
+        "armGroupLabels": "",
+        "otherNames": ""
+      },
+      {
+        "nctId": "NCT00000105",
+        "type": "BIOLOGICAL",
+        "name": "Biosyn KLH",
+        "description": "Biosyn KLH 1000 mcg (1 mg) without adjuvant, subcutaneous treatment.",
+        "armGroupLabels": "Arm B: Biosyn KLH, Arm C: Biosyn KLH with Montanide ISA51",
+        "otherNames": "Immunocyanin, IMMUCOTHEL, VACMUNE"
+      },
+      {
+        "nctId": "NCT00000105",
+        "type": "DRUG",
+        "name": "Montanide ISA51",
+        "description": "Emulsify the KLH with Montanide ISA-51.",
+        "armGroupLabels": "Arm C: Biosyn KLH with Montanide ISA51",
+        "otherNames": "Montanide ISA 51 VG"
+      },
+      {
+        "nctId": "NCT00000105",
+        "type": "BIOLOGICAL",
+        "name": "Intracel KLH Vaccine",
+        "description": "Intracel KLH 1000 mcg without adjuvant, subcutaneous treatment.",
+        "armGroupLabels": "Arm A: Intracel KLH",
+        "otherNames": "KLH BCI-ImmuneActivator(TM), IntraCel"
+      },
+      {
+        "nctId": "NCT00000105",
+        "type": "BIOLOGICAL",
+        "name": "Tetanus toxoid",
+        "description": "Tetanus toxoid adsorbed, aluminum phosphate adsorbed.",
+        "armGroupLabels": "Arm A: Intracel KLH, Arm B: Biosyn KLH",
+        "otherNames": "PUROGENATED"
+      },
+      {
+        "nctId": "NCT00000106",
+        "type": "DEVICE",
+        "name": "Whole body hyperthermia unit",
+        "description": "",
+        "armGroupLabels": "",
+        "otherNames": ""
+      },
+      {
+        "nctId": "NCT00000108",
+        "type": "BEHAVIORAL",
+        "name": "Exercise",
+        "description": "",
+        "armGroupLabels": "",
+        "otherNames": ""
+      },
+      {
+        "nctId": "NCT00000110",
+        "type": "PROCEDURE",
+        "name": "magnetic resonance spectroscopy",
+        "description": "",
+        "armGroupLabels": "",
+        "otherNames": ""
+      },
+      {
+        "nctId": "NCT00000110",
+        "type": "DRUG",
+        "name": "dietary fat",
+        "description": "",
+        "armGroupLabels": "",
+        "otherNames": ""
+      }
+    ],
+    "Collaborators": [
+      {
+        "nctId": "NCT00000104",
+        "collaboratorName": "HRSA/Maternal and Child Health Bureau",
+        "collaboratorClass": "FED"
+      },
+      {
+        "nctId": "NCT00000113",
+        "collaboratorName": "National Eye Institute (NEI)",
+        "collaboratorClass": "NIH"
+      },
+      {
+        "nctId": "NCT00000125",
+        "collaboratorName": "National Eye Institute (NEI)",
+        "collaboratorClass": "NIH"
+      },
+      {
+        "nctId": "NCT00000134",
+        "collaboratorName": "Baylor College of Medicine",
+        "collaboratorClass": "OTHER"
+      },
+      {
+        "nctId": "NCT00000134",
+        "collaboratorName": "Icahn School of Medicine at Mount Sinai",
+        "collaboratorClass": "OTHER"
+      },
+      {
+        "nctId": "NCT00000134",
+        "collaboratorName": "Johns Hopkins University",
+        "collaboratorClass": "OTHER"
+      },
+      {
+        "nctId": "NCT00000134",
+        "collaboratorName": "Memorial Sloan Kettering Cancer Center",
+        "collaboratorClass": "OTHER"
+      },
+      {
+        "nctId": "NCT00000134",
+        "collaboratorName": "National Institute of Allergy and Infectious Diseases (NIAID)",
+        "collaboratorClass": "NIH"
+      },
+      {
+        "nctId": "NCT00000134",
+        "collaboratorName": "New York Presbyterian Hospital",
+        "collaboratorClass": "OTHER"
+      },
+      {
+        "nctId": "NCT00000136",
+        "collaboratorName": "Louisiana State University Health Sciences Center in New Orleans",
+        "collaboratorClass": "OTHER"
+      }
+    ],
+    "Outcomes": [
+      {
+        "nctId": "NCT00000125",
+        "type": "PRIMARY",
+        "title": "Incidence of Primary Open-Angle Glaucoma in Hypotensive Patients",
+        "description": "Comparison of the cumulative proportion of participants who develop primary open-angle glaucoma.",
+        "createdOn": "11/26/2025"
+      },
+      {
+        "nctId": "NCT00000134",
+        "type": "PRIMARY",
+        "title": "Morbidity",
+        "description": "To determine the best therapeutic regimen, using currently approved drugs, for target disease control.",
+        "createdOn": "11/26/2025"
+      },
+      {
+        "nctId": "NCT00000135",
+        "type": "PRIMARY",
+        "title": "Mortality Rate",
+        "description": "To evaluate the efficacy of an intravenous human monoclonal antibody to cytomegalovirus.",
+        "createdOn": "11/26/2025"
+      },
+      {
+        "nctId": "NCT00000136",
+        "type": "PRIMARY",
+        "title": "Mortality",
+        "description": "",
+        "createdOn": "11/26/2025"
+      },
+      {
+        "nctId": "NCT00000142",
+        "type": "PRIMARY",
+        "title": "Survival",
+        "description": "",
+        "createdOn": "11/26/2025"
+      },
+      {
+        "nctId": "NCT00000143",
+        "type": "PRIMARY",
+        "title": "Survival",
+        "description": "",
+        "createdOn": "11/26/2025"
+      },
+      {
+        "nctId": "NCT00000371",
+        "type": "PRIMARY",
+        "title": "Scale for the Assessment of Negative Symptoms (SANS)",
+        "description": "Slope of SANS total score from baseline to week 8 in the treatment and placebo groups.",
+        "createdOn": "11/26/2025"
+      },
+      {
+        "nctId": "NCT00000378",
+        "type": "PRIMARY",
+        "title": "HAMILTON Rating Scale for DEPRESSION Range",
+        "description": "Hamilton scale range 0-40; values below 7 are considered normal.",
+        "createdOn": "11/26/2025"
+      },
+      {
+        "nctId": "NCT00000392",
+        "type": "SECONDARY",
+        "title": "Change in Neurocognitive Performance Domain z Scores From Baseline",
+        "description": "Higher values for change in z-score represent an improvement in neurocognitive performance.",
+        "createdOn": "11/26/2025"
+      },
+      {
+        "nctId": "NCT00000479",
+        "type": "PRIMARY",
+        "title": "Number of Participants With Cancer, Excluding Nonmelanoma Skin Cancer",
+        "description": "",
+        "createdOn": "11/26/2025"
+      }
+    ],
+    "BioMarkers": [
+      {
+        "nctId": "NCT00000102",
+        "normalizedName": "adrenocorticotropic hormone"
+      },
+      {
+        "nctId": "NCT00000104",
+        "normalizedName": "event-related potential (ERP)"
+      },
+      {
+        "nctId": "NCT00000104",
+        "normalizedName": "blood lead level"
+      },
+      {
+        "nctId": "NCT00000105",
+        "normalizedName": "Antigen-specific immune response (KLH and Tetanus Toxoid)"
+      },
+      {
+        "nctId": "NCT00000105",
+        "normalizedName": "T-cells"
+      },
+      {
+        "nctId": "NCT00000106",
+        "normalizedName": "cellular tumor necrosis factor receptors"
+      },
+      {
+        "nctId": "NCT00000106",
+        "normalizedName": "cytokines"
+      },
+      {
+        "nctId": "NCT00000106",
+        "normalizedName": "C-reactive protein (CRP)"
+      },
+      {
+        "nctId": "NCT00000106",
+        "normalizedName": "tumor necrosis factor (TNF)"
+      },
+      {
+        "nctId": "NCT00000106",
+        "normalizedName": "erythrocyte sedimentation rate (ESR)"
+      }
+    ],
+    "Investigators": [
+      {
+        "nctId": "NCT00000169",
+        "name": "Julie A. Yu, OD",
+        "role": "CONTACT",
+        "phone": "714-992-7806",
+        "email": "jyu@scco.edu"
+      },
+      {
+        "nctId": "NCT00000169",
+        "name": "Ruth E. Manny, OD PhD",
+        "role": "CONTACT",
+        "phone": "713-743-1944",
+        "email": "rmanny@uh.edu"
+      },
+      {
+        "nctId": "NCT00000169",
+        "name": "Sandral Hullett, MD, et al",
+        "role": "CONTACT",
+        "phone": "205-372-3674",
+        "email": "kleinstein@icare.opt.uab.edu"
+      },
+      {
+        "nctId": "NCT00001159",
+        "name": "NIH Clinical Center Office of Patient Recruitment (OPR)",
+        "role": "CONTACT",
+        "phone": "800-411-1222",
+        "email": "ccopr@nih.gov"
+      },
+      {
+        "nctId": "NCT00001160",
+        "name": "NIH Clinical Center Office of Patient Recruitment (OPR)",
+        "role": "CONTACT",
+        "phone": "800-411-1222",
+        "email": "ccopr@nih.gov"
+      },
+      {
+        "nctId": "NCT00001174",
+        "name": "NIH Clinical Center Office of Patient Recruitment (OPR)",
+        "role": "CONTACT",
+        "phone": "800-411-1222",
+        "email": "ccopr@nih.gov"
+      },
+      {
+        "nctId": "NCT00001177",
+        "name": "NIH Clinical Center Office of Patient Recruitment (OPR)",
+        "role": "CONTACT",
+        "phone": "800-411-1222",
+        "email": "ccopr@nih.gov"
+      },
+      {
+        "nctId": "NCT00001208",
+        "name": "NIH Clinical Center Office of Patient Recruitment (OPR)",
+        "role": "CONTACT",
+        "phone": "800-411-1222",
+        "email": "ccopr@nih.gov"
+      },
+      {
+        "nctId": "NCT00001238",
+        "name": "National Cancer Institute Referral Office",
+        "role": "CONTACT",
+        "phone": "888-624-1937",
+        "email": ""
+      },
+      {
+        "nctId": "NCT00001244",
+        "name": "Ivan Fuss, M.D.",
+        "role": "CONTACT",
+        "phone": "301-761-7091",
+        "email": "ifuss@niaid.nih.gov"
+      }
+    ],
+    "Clinical Sites": [
+      {
+        "nctId": "NCT00000102",
+        "facility": "Medical University Of South Carolina",
+        "status": "",
+        "city": "Charleston",
+        "state": "South Carolina",
+        "country": "United States",
+        "zip": "",
+        "latitude": "32.7763",
+        "longitude": "-79.9327"
+      },
+      {
+        "nctId": "NCT00000104",
+        "facility": "Department Of Neurology 420 Delaware St. Se, Box 486 Mayo",
+        "status": "",
+        "city": "Minneapolis",
+        "state": "Minnesota",
+        "country": "United States",
+        "zip": "55455",
+        "latitude": "44.98",
+        "longitude": "-93.2638"
+      },
+      {
+        "nctId": "NCT00000105",
+        "facility": "Division Of Hematology, Oncology, And Transplantation 420 Delaware St., Se, Box 806 Mayo",
+        "status": "",
+        "city": "Minneapolis",
+        "state": "Minnesota",
+        "country": "United States",
+        "zip": "55455",
+        "latitude": "44.98",
+        "longitude": "-93.2638"
+      },
+      {
+        "nctId": "NCT00000106",
+        "facility": "K4/666 Csc 600 Highland Av",
+        "status": "",
+        "city": "Madison",
+        "state": "Wisconsin",
+        "country": "United States",
+        "zip": "53792",
+        "latitude": "43.0731",
+        "longitude": "-89.4012"
+      },
+      {
+        "nctId": "NCT00000107",
+        "facility": "University Of Vermont",
+        "status": "",
+        "city": "Burlington",
+        "state": "Vermont",
+        "country": "United States",
+        "zip": "05401",
+        "latitude": "44.4759",
+        "longitude": "-73.2121"
+      },
+      {
+        "nctId": "NCT00000108",
+        "facility": "3060G Central Campus Recreation Bldg 401 Washtenaw Ave.",
+        "status": "",
+        "city": "Ann Arbor",
+        "state": "Michigan",
+        "country": "United States",
+        "zip": "48109-2214",
+        "latitude": "42.2776",
+        "longitude": "-83.7409"
+      },
+      {
+        "nctId": "NCT00000110",
+        "facility": "The University Of Alabama At Birmingham Nutrition Sciences Department",
+        "status": "",
+        "city": "Birmingham",
+        "state": "Alabama",
+        "country": "United States",
+        "zip": "35294",
+        "latitude": "33.5207",
+        "longitude": "-86.8025"
+      },
+      {
+        "nctId": "NCT00000112",
+        "facility": "Yale University School Of Medicine, Pediatric Endocrinology",
+        "status": "RECRUITING",
+        "city": "New Haven",
+        "state": "Connecticut",
+        "country": "United States",
+        "zip": "06520-8064",
+        "latitude": "41.3081",
+        "longitude": "-72.9282"
+      },
+      {
+        "nctId": "NCT00000113",
+        "facility": "University Of Alabama-Birmingham, School Of Optometry",
+        "status": "",
+        "city": "Birmingham",
+        "state": "Alabama",
+        "country": "United States",
+        "zip": "35294-0010",
+        "latitude": "33.5207",
+        "longitude": "-86.8025"
+      },
+      {
+        "nctId": "NCT00000116",
+        "facility": "Berman-Gund Laboratory For The Study Of Retinal Degenerations",
+        "status": "",
+        "city": "Boston",
+        "state": "Massachusetts",
+        "country": "United States",
+        "zip": "02114",
+        "latitude": "42.3584",
+        "longitude": "-71.0598"
+      }
+    ],
+    "Participant Flow": [
+      {
+        "nctId": "NCT00001277",
+        "flowId": "NCT00001277_PF_3cb10",
+        "dwGroupId": "FG000",
+        "withdrawReason": "Adverse Event",
+        "count": "0",
+        "flowGroupId": "FG000",
+        "groupTitle": "Primary Hyperparathyroidism - Imaging",
+        "groupDescription": "Patients with confirmed or suspected primary hyperparathyroidism."
+      },
+      {
+        "nctId": "NCT00001277",
+        "flowId": "NCT00001277_PF_3cb10",
+        "dwGroupId": "FG000",
+        "withdrawReason": "Adverse Event",
+        "count": "0",
+        "flowGroupId": "FG002",
+        "groupTitle": "DOTATATE and F-DOPA",
+        "groupDescription": "Patients scanned using imaging agents 68GAL and F-DOPA."
+      },
+      {
+        "nctId": "NCT00001277",
+        "flowId": "NCT00001277_PF_3cb10",
+        "dwGroupId": "FG001",
+        "withdrawReason": "Adverse Event",
+        "count": "0",
+        "flowGroupId": "FG001",
+        "groupTitle": "Primary Hyperparathyroidism",
+        "groupDescription": "Patients with confirmed or suspected primary hyperparathyroidism."
+      },
+      {
+        "nctId": "NCT00001277",
+        "flowId": "NCT00001277_PF_3cb10",
+        "dwGroupId": "FG002",
+        "withdrawReason": "Adverse Event",
+        "count": "1",
+        "flowGroupId": "FG000",
+        "groupTitle": "Primary Hyperparathyroidism - Imaging",
+        "groupDescription": "Patients with confirmed or suspected primary hyperparathyroidism."
+      },
+      {
+        "nctId": "NCT00000620",
+        "flowId": "NCT00000620_PF_bdfd1",
+        "dwGroupId": "FG000",
+        "withdrawReason": "Death",
+        "count": "86",
+        "flowGroupId": "FG000",
+        "groupTitle": "Glycemia Trial: Intensive Control",
+        "groupDescription": "Open label administration of glycemia intervention."
+      },
+      {
+        "nctId": "NCT00000620",
+        "flowId": "NCT00000620_PF_bdfd1",
+        "dwGroupId": "FG000",
+        "withdrawReason": "Death",
+        "count": "86",
+        "flowGroupId": "FG001",
+        "groupTitle": "Glycemia Trial: Intensive Control",
+        "groupDescription": "Open label administration of glycemia intervention."
+      },
+      {
+        "nctId": "NCT00000620",
+        "flowId": "NCT00000620_PF_bdfd1",
+        "dwGroupId": "FG000",
+        "withdrawReason": "Death",
+        "count": "86",
+        "flowGroupId": "FG002",
+        "groupTitle": "Glycemia Trial: Standard Control",
+        "groupDescription": "Open label administration of control treatment."
+      },
+      {
+        "nctId": "NCT00001277",
+        "flowId": "NCT00001277_PF_3cb10",
+        "dwGroupId": "FG000",
+        "withdrawReason": "The tracer F-DOPA did not meet Quality Control",
+        "count": "0",
+        "flowGroupId": "FG002",
+        "groupTitle": "DOTATATE and F-DOPA",
+        "groupDescription": "Patients scanned using imaging agents."
+      },
+      {
+        "nctId": "NCT00001277",
+        "flowId": "NCT00001277_PF_3cb10",
+        "dwGroupId": "FG001",
+        "withdrawReason": "The tracer F-DOPA did not meet Quality Control",
+        "count": "0",
+        "flowGroupId": "FG001",
+        "groupTitle": "Primary Hyperparathyroidism",
+        "groupDescription": "Patients with confirmed or suspected primary hyperparathyroidism."
+      },
+      {
+        "nctId": "NCT00001277",
+        "flowId": "NCT00001277_PF_3cb10",
+        "dwGroupId": "FG002",
+        "withdrawReason": "The tracer F-DOPA did not meet Quality Control",
+        "count": "2",
+        "flowGroupId": "FG000",
+        "groupTitle": "Primary Hyperparathyroidism - Imaging",
+        "groupDescription": "Patients with confirmed or suspected primary hyperparathyroidism."
+      }
+    ],
+    "Adverse Events": [
+      {
+        "nctId": "NCT00000143",
+        "aeId": "NCT00000143_AE",
+        "freqThreshold": "0",
+        "timeFrame": "3 years",
+        "groupId": "EG000",
+        "groupTitle": "Ganciclovir Implant",
+        "groupDesc": "Ganciclovir device and observation.",
+        "deathsAffected": "",
+        "deathsAtRisk": "",
+        "seriousAffected": "0",
+        "seriousAtRisk": "31",
+        "otherAffected": "0",
+        "otherAtRisk": "31"
+      },
+      {
+        "nctId": "NCT00000143",
+        "aeId": "NCT00000143_AE",
+        "freqThreshold": "0",
+        "timeFrame": "3 years",
+        "groupId": "EG001",
+        "groupTitle": "Cidofovir IV",
+        "groupDesc": "Cidofovir intravenous treatment.",
+        "deathsAffected": "",
+        "deathsAtRisk": "",
+        "seriousAffected": "0",
+        "seriousAtRisk": "30",
+        "otherAffected": "0",
+        "otherAtRisk": "30"
+      },
+      {
+        "nctId": "NCT00001213",
+        "aeId": "NCT00001213_AE",
+        "freqThreshold": "0",
+        "timeFrame": "Adverse events period",
+        "groupId": "EG000",
+        "groupTitle": "Cysteamine Topical",
+        "groupDesc": "Cysteamine topical solution.",
+        "deathsAffected": "",
+        "deathsAtRisk": "",
+        "seriousAffected": "11",
+        "seriousAtRisk": "328",
+        "otherAffected": "257",
+        "otherAtRisk": "328"
+      },
+      {
+        "nctId": "NCT00001379",
+        "aeId": "NCT00001379_AE",
+        "freqThreshold": "0",
+        "timeFrame": "All-Cause Mortality",
+        "groupId": "EG000",
+        "groupTitle": "Participants Treated",
+        "groupDesc": "Interferon starting at 7 million units.",
+        "deathsAffected": "29",
+        "deathsAtRisk": "60",
+        "seriousAffected": "21",
+        "seriousAtRisk": "60",
+        "otherAffected": "57",
+        "otherAtRisk": "60"
+      },
+      {
+        "nctId": "NCT00001379",
+        "aeId": "NCT00001379_AE",
+        "freqThreshold": "0",
+        "timeFrame": "All-Cause Mortality",
+        "groupId": "EG001",
+        "groupTitle": "Treated With Initial",
+        "groupDesc": "Etoposide, prednisone and related regimen.",
+        "deathsAffected": "15",
+        "deathsAtRisk": "28",
+        "seriousAffected": "20",
+        "seriousAtRisk": "28",
+        "otherAffected": "28",
+        "otherAtRisk": "28"
+      },
+      {
+        "nctId": "NCT00001379",
+        "aeId": "NCT00001379_AE",
+        "freqThreshold": "0",
+        "timeFrame": "All-Cause Mortality",
+        "groupId": "EG002",
+        "groupTitle": "Participants Enrolled",
+        "groupDesc": "Participants were enrolled in study.",
+        "deathsAffected": "1",
+        "deathsAtRisk": "5",
+        "seriousAffected": "0",
+        "seriousAtRisk": "5",
+        "otherAffected": "0",
+        "otherAtRisk": "5"
+      },
+      {
+        "nctId": "NCT00000142",
+        "aeId": "NCT00000142_AE",
+        "freqThreshold": "5",
+        "timeFrame": "1 year, 10 months",
+        "groupId": "EG000",
+        "groupTitle": "Treatment Deferral",
+        "groupDesc": "IV treatment deferral arm.",
+        "deathsAffected": "",
+        "deathsAtRisk": "",
+        "seriousAffected": "3",
+        "seriousAtRisk": "26",
+        "otherAffected": "0",
+        "otherAtRisk": "26"
+      },
+      {
+        "nctId": "NCT00000142",
+        "aeId": "NCT00000142_AE",
+        "freqThreshold": "5",
+        "timeFrame": "1 year, 10 months",
+        "groupId": "EG001",
+        "groupTitle": "Cidofovir (Low Dose)",
+        "groupDesc": "5 mg/kg IV treatment.",
+        "deathsAffected": "",
+        "deathsAtRisk": "",
+        "seriousAffected": "13",
+        "seriousAtRisk": "26",
+        "otherAffected": "2",
+        "otherAtRisk": "26"
+      },
+      {
+        "nctId": "NCT00000142",
+        "aeId": "NCT00000142_AE",
+        "freqThreshold": "5",
+        "timeFrame": "1 year, 10 months",
+        "groupId": "EG002",
+        "groupTitle": "Cidofovir (High Dose)",
+        "groupDesc": "5 mg/kg IV high-dose treatment.",
+        "deathsAffected": "",
+        "deathsAtRisk": "",
+        "seriousAffected": "8",
+        "seriousAtRisk": "12",
+        "otherAffected": "2",
+        "otherAtRisk": "12"
+      },
+      {
+        "nctId": "NCT00001151",
+        "aeId": "NCT00001151_AE",
+        "freqThreshold": "0",
+        "timeFrame": "",
+        "groupId": "EG000",
+        "groupTitle": "Group 1",
+        "groupDesc": "Patient has rickets clinical findings.",
+        "deathsAffected": "",
+        "deathsAtRisk": "",
+        "seriousAffected": "0",
+        "seriousAtRisk": "6",
+        "otherAffected": "0",
+        "otherAtRisk": "6"
+      }
+    ]
+  }
+}
